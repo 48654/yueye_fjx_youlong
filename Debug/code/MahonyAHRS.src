@@ -1,0 +1,5173 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
+	.compiler_invocation	"ctc -f cc10752a --dep-file=MahonyAHRS.d -c99 --fp-model=2cFlnrSTz -D__CPU__=tc26xb -D__CPU_TC26XB__ --core=tc1.6.x -D__CPU__=tc26xb -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\code -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Configurations -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Infra -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B\\\\_Reg -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Service -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If\\\\Ccu6If -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\StdIf -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Bsp -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Comm -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\General -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Math -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Time -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Asc -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Lin -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Spi -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6 -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Icu -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmBc -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmHl -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TPwm -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Timer -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TimerWithTrigger -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Cam -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\CStart -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Irq -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Trap -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Dma -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Dsadc -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Rdc -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Dts -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Eray -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Phy_Pef7071 -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Crc -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Fft -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12 -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\IncrEnc -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Pwm -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\PwmHl -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Timer -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim\\\\In -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Pwm -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\PwmHl -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Timer -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Trig -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Hssl -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\I2c -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Driver -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Msc -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Can -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Io -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5 -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Psi5 -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Psi5s -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiMaster -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiSlave -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Sent -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Timer -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Adc -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Std -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Impl -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\DataHandling -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\InternalMux -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_PinMap -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\zf_common -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\zf_device -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\libraries\\\\zf_driver -IH:\\\\smart_cars_example\\\\yueye\\\\yueye_fjx_youlong\\\\user -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2004 -o code/MahonyAHRS.src ../code/MahonyAHRS.c"
+	.compiler_name		"ctc"
+	;source	'../code/MahonyAHRS.c'
+
+	
+$TC16X
+	
+	.sdecl	'.text.MahonyAHRS.Mahony_Init',code,cluster('Mahony_Init')
+	.sect	'.text.MahonyAHRS.Mahony_Init'
+	.align	2
+	
+	.global	Mahony_Init
+; Function Mahony_Init
+.L31:
+Mahony_Init:	.type	func
+	movh.a	a15,#@his(twoKi)
+	lea	a15,[a15]@los(twoKi)
+.L606:
+	mov	d15,#0
+.L607:
+	st.w	[a15],d15
+.L608:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+.L609:
+	movh	d15,#16256
+.L610:
+	st.w	[a15],d15
+.L611:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+.L612:
+	mov	d15,#0
+.L613:
+	st.w	[a15],d15
+.L614:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+.L615:
+	mov	d15,#0
+.L616:
+	st.w	[a15],d15
+.L617:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+.L618:
+	mov	d15,#0
+.L619:
+	st.w	[a15],d15
+.L620:
+	movh.a	a15,#@his(integralFBx)
+	lea	a15,[a15]@los(integralFBx)
+.L621:
+	mov	d15,#0
+.L622:
+	st.w	[a15],d15
+.L623:
+	movh.a	a15,#@his(integralFBy)
+	lea	a15,[a15]@los(integralFBy)
+.L624:
+	mov	d15,#0
+.L625:
+	st.w	[a15],d15
+.L626:
+	movh.a	a15,#@his(integralFBz)
+	lea	a15,[a15]@los(integralFBz)
+.L627:
+	mov	d15,#0
+.L628:
+	st.w	[a15],d15
+.L629:
+	movh.a	a15,#@his(anglesComputed)
+	lea	a15,[a15]@los(anglesComputed)
+.L630:
+	mov	d15,#0
+.L631:
+	st.b	[a15],d15
+.L632:
+	movh.a	a15,#@his(invSampleFreq)
+	lea	a15,[a15]@los(invSampleFreq)
+.L633:
+	movh	d15,#16256
+.L634:
+	div.f	d15,d15,d4
+.L635:
+	st.w	[a15],d15
+.L636:
+	ret
+.L161:
+	
+__Mahony_Init_function_end:
+	.size	Mahony_Init,__Mahony_Init_function_end-Mahony_Init
+.L61:
+	; End of function
+	
+	.sdecl	'.text.MahonyAHRS.Mahony_invSqrt',code,cluster('Mahony_invSqrt')
+	.sect	'.text.MahonyAHRS.Mahony_invSqrt'
+	.align	2
+	
+	.global	Mahony_invSqrt
+; Function Mahony_invSqrt
+.L33:
+Mahony_invSqrt:	.type	func
+	movh	d15,#16128
+.L893:
+	mul.f	d0,d4,d15
+.L215:
+	mov	d15,#23007
+	addih	d15,d15,#24375
+.L894:
+	sha	d4,#-1
+.L214:
+	sub	d15,d4
+.L895:
+	movh	d1,#16320
+.L896:
+	mul.f	d2,d0,d15
+.L897:
+	msub.f	d1,d1,d2,d15
+.L898:
+	mul.f	d15,d15,d1
+.L217:
+	movh	d1,#16320
+.L899:
+	mul.f	d0,d0,d15
+.L216:
+	msub.f	d0,d1,d0,d15
+.L900:
+	mul.f	d2,d15,d0
+.L218:
+	j	.L2
+.L2:
+	ret
+.L207:
+	
+__Mahony_invSqrt_function_end:
+	.size	Mahony_invSqrt,__Mahony_invSqrt_function_end-Mahony_invSqrt
+.L96:
+	; End of function
+	
+	.sdecl	'.text.MahonyAHRS.MahonyAHRSinit',code,cluster('MahonyAHRSinit')
+	.sect	'.text.MahonyAHRS.MahonyAHRSinit'
+	.align	2
+	
+	.global	MahonyAHRSinit
+; Function MahonyAHRSinit
+.L35:
+MahonyAHRSinit:	.type	func
+	sub.a	a10,#8
+.L219:
+	mov	d8,d4
+.L222:
+	mov	d15,d5
+.L224:
+	mov	d12,d6
+.L226:
+	mov	d11,d7
+.L228:
+	ld.w	d10,[a10]8
+.L230:
+	ld.w	d9,[a10]12
+.L232:
+	mul.f	d0,d15,d15
+.L792:
+	madd.f	d0,d0,d8,d8
+.L793:
+	madd.f	d4,d0,d12,d12
+.L220:
+	call	Mahony_invSqrt
+.L221:
+	mul.f	d8,d8,d2
+.L794:
+	mul.f	d13,d15,d2
+.L225:
+	mul.f	d12,d12,d2
+.L795:
+	extr.u	d0,d11,#23,#8
+	ne	d15,d0,#0
+.L796:
+	jeq	d15,#0,.L3
+.L797:
+	extr.u	d15,d10,#23,#8
+	ne	d15,d15,#0
+	jeq	d15,#0,.L4
+.L798:
+	extr.u	d15,d9,#23,#8
+	ne	d15,d15,#0
+	jeq	d15,#0,.L5
+.L799:
+	mul.f	d15,d10,d10
+.L800:
+	madd.f	d15,d15,d11,d11
+.L801:
+	madd.f	d4,d15,d9,d9
+	call	Mahony_invSqrt
+.L802:
+	mul.f	d11,d11,d2
+.L803:
+	mul.f	d10,d10,d2
+.L804:
+	mul.f	d9,d9,d2
+.L5:
+.L4:
+.L3:
+	insn.t	d4,d8:31,d8:31
+.L805:
+	mov	d5,d12
+.L235:
+	call	atan2f
+.L236:
+	mov	d14,d2
+.L238:
+	mov	e4,d12,d13
+	call	atan2f
+.L237:
+	mov	d8,d2
+.L223:
+	mov	d4,d8
+.L239:
+	call	sinf
+.L241:
+	mov	d12,d2
+.L227:
+	mov	d4,d8
+.L244:
+	call	cosf
+.L242:
+	mov	d13,d2
+.L234:
+	mov	d4,d14
+.L247:
+	call	cosf
+.L245:
+	st.w	[a10],d2
+.L249:
+	mov	d4,d14
+.L250:
+	call	sinf
+.L248:
+	extr.u	d15,d11,#23,#8
+	ne	d15,d15,#0
+.L806:
+	jeq	d15,#0,.L6
+.L807:
+	extr.u	d15,d10,#23,#8
+	ne	d15,d15,#0
+	jeq	d15,#0,.L7
+.L808:
+	extr.u	d15,d9,#23,#8
+	ne	d15,d15,#0
+	jeq	d15,#0,.L8
+.L809:
+	mul.f	d15,d9,d2
+.L810:
+	mul.f	d0,d10,d2
+.L811:
+	mul.f	d0,d0,d12
+.L812:
+	ld.w	d1,[a10]
+.L252:
+	madd.f	d0,d0,d11,d1
+.L813:
+	madd.f	d5,d0,d15,d13
+.L253:
+	mul.f	d15,d10,d13
+.L814:
+	msub.f	d15,d15,d9,d12
+.L254:
+	insn.t	d4,d15:31,d15:31
+.L815:
+	call	atan2f
+.L251:
+	mov	d9,d2
+.L233:
+	j	.L9
+.L8:
+.L7:
+.L6:
+	mov	d9,#0
+.L9:
+	movh	d15,#16128
+.L816:
+	mul.f	d4,d8,d15
+	call	cosf
+.L255:
+	mov	d10,d2
+.L231:
+	movh	d15,#16128
+.L817:
+	mul.f	d4,d14,d15
+	call	cosf
+.L256:
+	mov	d11,d2
+.L229:
+	movh	d15,#16128
+.L818:
+	mul.f	d4,d9,d15
+	call	cosf
+.L257:
+	mov	d12,d2
+.L243:
+	movh	d15,#16128
+.L819:
+	mul.f	d4,d8,d15
+	call	sinf
+.L258:
+	mov	d8,d2
+.L240:
+	movh	d15,#16128
+.L820:
+	mul.f	d4,d14,d15
+	call	sinf
+.L259:
+	mov	d13,d2
+.L246:
+	movh	d15,#16128
+.L821:
+	mul.f	d4,d9,d15
+	call	sinf
+.L260:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+.L822:
+	mul.f	d15,d10,d11
+.L823:
+	mul.f	d0,d8,d13
+.L824:
+	mul.f	d0,d0,d2
+.L825:
+	madd.f	d15,d0,d15,d12
+.L826:
+	st.w	[a15],d15
+.L827:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+.L828:
+	mul.f	d15,d8,d11
+.L829:
+	mul.f	d15,d15,d12
+.L830:
+	mul.f	d0,d10,d13
+.L831:
+	msub.f	d15,d15,d0,d2
+.L832:
+	st.w	[a15],d15
+.L833:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+.L834:
+	mul.f	d15,d10,d13
+.L835:
+	mul.f	d0,d8,d11
+.L836:
+	mul.f	d0,d0,d2
+.L837:
+	madd.f	d15,d0,d15,d12
+.L838:
+	st.w	[a15],d15
+.L839:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+.L840:
+	mul.f	d15,d10,d11
+.L841:
+	mul.f	d15,d15,d2
+.L842:
+	mul.f	d0,d8,d13
+.L843:
+	msub.f	d15,d15,d0,d12
+.L844:
+	st.w	[a15],d15
+.L845:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d15,[a15]
+.L846:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d0,[a15]
+.L847:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d1,[a15]
+.L848:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d2,[a15]
+.L261:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d3,[a15]
+.L849:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d4,[a15]
+.L850:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d5,[a15]
+.L851:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d6,[a15]
+.L852:
+	mul.f	d5,d5,d6
+.L853:
+	madd.f	d3,d5,d3,d4
+.L854:
+	madd.f	d1,d3,d1,d2
+.L855:
+	madd.f	d4,d1,d15,d0
+	call	Mahony_invSqrt
+.L262:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	movh.a	a2,#@his(q0)
+	lea	a2,[a2]@los(q0)
+	ld.w	d15,[a2]
+.L856:
+	mul.f	d15,d15,d2
+	st.w	[a15],d15
+.L857:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	movh.a	a2,#@his(q1)
+	lea	a2,[a2]@los(q1)
+	ld.w	d15,[a2]
+.L858:
+	mul.f	d15,d15,d2
+	st.w	[a15],d15
+.L859:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	movh.a	a2,#@his(q2)
+	lea	a2,[a2]@los(q2)
+	ld.w	d15,[a2]
+.L860:
+	mul.f	d15,d15,d2
+	st.w	[a15],d15
+.L861:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	movh.a	a2,#@his(q3)
+	lea	a2,[a2]@los(q3)
+	ld.w	d15,[a2]
+.L862:
+	mul.f	d15,d15,d2
+	st.w	[a15],d15
+.L863:
+	ret
+.L181:
+	
+__MahonyAHRSinit_function_end:
+	.size	MahonyAHRSinit,__MahonyAHRSinit_function_end-MahonyAHRSinit
+.L76:
+	; End of function
+	
+	.sdecl	'.text.MahonyAHRS.Mahony_update',code,cluster('Mahony_update')
+	.sect	'.text.MahonyAHRS.Mahony_update'
+	.align	2
+	
+	.global	Mahony_update
+; Function Mahony_update
+.L37:
+Mahony_update:	.type	func
+	sub.a	a10,#40
+.L263:
+	mov	d8,d7
+.L268:
+	ld.w	d9,[a10]40
+.L270:
+	ld.w	d10,[a10]44
+.L272:
+	ld.w	d11,[a10]48
+.L274:
+	ld.w	d12,[a10]52
+.L276:
+	ld.w	d13,[a10]56
+.L278:
+	mov.u	d0,#64057
+	addih	d0,d0,#15502
+.L437:
+	mul.f	d15,d4,d0
+.L265:
+	st.w	[a10]12,d15
+.L281:
+	mov.u	d15,#64057
+.L280:
+	addih	d15,d15,#15502
+.L438:
+	mul.f	d15,d5,d15
+.L266:
+	st.w	[a10]20,d15
+.L283:
+	mov.u	d15,#64057
+.L282:
+	addih	d15,d15,#15502
+.L439:
+	mul.f	d15,d6,d15
+.L267:
+	st.w	[a10]24,d15
+.L285:
+	extr.u	d15,d11,#23,#8
+.L284:
+	eq	d15,d15,#0
+.L440:
+	jeq	d15,#0,.L10
+.L441:
+	extr.u	d15,d12,#23,#8
+	eq	d15,d15,#0
+	jeq	d15,#0,.L11
+.L442:
+	extr.u	d15,d13,#23,#8
+	eq	d15,d15,#0
+	jeq	d15,#0,.L12
+.L443:
+	st.w	[a10],d9
+.L444:
+	st.w	[a10]4,d10
+.L445:
+	ld.w	d4,[a10]12
+.L286:
+	ld.w	d5,[a10]20
+.L287:
+	ld.w	d6,[a10]24
+.L288:
+	mov	d7,d8
+	call	MahonyAHRSupdateIMU
+.L264:
+	j	.L13
+.L12:
+.L11:
+.L10:
+	extr.u	d15,d8,#23,#8
+	eq	d15,d15,#0
+.L446:
+	jeq	d15,#0,.L14
+.L447:
+	extr.u	d15,d9,#23,#8
+	eq	d15,d15,#0
+	jeq	d15,#0,.L15
+.L448:
+	extr.u	d15,d10,#23,#8
+	jeq	d15,#0,.L16
+.L15:
+.L14:
+	mul.f	d15,d9,d9
+.L449:
+	madd.f	d15,d15,d8,d8
+.L450:
+	madd.f	d4,d15,d10,d10
+	call	Mahony_invSqrt
+.L289:
+	mul.f	d15,d8,d2
+.L269:
+	st.w	[a10]28,d15
+.L291:
+	mul.f	d15,d9,d2
+.L271:
+	st.w	[a10]40,d15
+.L451:
+	mul.f	d15,d10,d2
+.L273:
+	st.w	[a10]44,d15
+.L452:
+	mul.f	d15,d12,d12
+.L292:
+	madd.f	d15,d15,d11,d11
+.L453:
+	madd.f	d4,d15,d13,d13
+	call	Mahony_invSqrt
+.L454:
+	mul.f	d15,d11,d2
+.L275:
+	st.w	[a10]48,d15
+.L455:
+	mul.f	d15,d12,d2
+.L277:
+	st.w	[a10]52,d15
+.L456:
+	mul.f	d15,d13,d2
+.L279:
+	st.w	[a10]56,d15
+.L457:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d15,[a15]
+.L293:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d0,[a15]
+.L458:
+	mul.f	d15,d15,d0
+.L294:
+	st.w	[a10]16,d15
+.L296:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d15,[a15]
+.L295:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d0,[a15]
+.L459:
+	mul.f	d8,d15,d0
+.L297:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d15,[a15]
+.L460:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d0,[a15]
+.L461:
+	mul.f	d9,d15,d0
+.L299:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d15,[a15]
+.L462:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d0,[a15]
+.L463:
+	mul.f	d10,d15,d0
+.L300:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d15,[a15]
+.L464:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d0,[a15]
+.L465:
+	mul.f	d15,d15,d0
+.L301:
+	st.w	[a10]8,d15
+.L303:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d15,[a15]
+.L302:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d0,[a15]
+.L466:
+	mul.f	d11,d15,d0
+.L304:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d15,[a15]
+.L467:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d0,[a15]
+.L468:
+	mul.f	d12,d15,d0
+.L305:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d15,[a15]
+.L469:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d0,[a15]
+.L470:
+	mul.f	d13,d15,d0
+.L306:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d15,[a15]
+.L471:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d0,[a15]
+.L472:
+	mul.f	d14,d15,d0
+.L307:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d15,[a15]
+.L473:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d0,[a15]
+.L474:
+	mul.f	d15,d15,d0
+.L308:
+	st.w	[a10]32,d15
+.L310:
+	add.f	d2,d12,d9
+.L290:
+	movh	d15,#16128
+.L309:
+	sub.f	d0,d15,d13
+.L475:
+	ld.w	d15,[a10]32
+.L311:
+	sub.f	d0,d0,d15
+.L476:
+	sub.f	d1,d11,d10
+.L477:
+	ld.w	d15,[a10]52
+.L312:
+	mul.f	d1,d15,d1
+.L478:
+	ld.w	d15,[a10]48
+.L313:
+	madd.f	d0,d1,d15,d0
+.L479:
+	ld.w	d15,[a10]56
+.L314:
+	madd.f	d15,d0,d15,d2
+.L315:
+	movh	d0,#16384
+.L480:
+	mul.f	d1,d15,d0
+.L316:
+	sub.f	d2,d14,d8
+.L481:
+	add.f	d3,d11,d10
+.L482:
+	movh	d15,#16128
+.L483:
+	ld.w	d0,[a10]8
+.L318:
+	sub.f	d0,d15,d0
+.L319:
+	ld.w	d15,[a10]32
+.L320:
+	sub.f	d0,d0,d15
+.L484:
+	ld.w	d15,[a10]52
+.L321:
+	mul.f	d0,d15,d0
+.L485:
+	ld.w	d15,[a10]48
+.L322:
+	madd.f	d0,d0,d15,d3
+.L486:
+	ld.w	d15,[a10]56
+.L323:
+	madd.f	d15,d0,d15,d2
+.L324:
+	movh	d0,#16384
+.L487:
+	mul.f	d15,d15,d0
+.L325:
+	mul.f	d15,d15,d15
+.L326:
+	madd.f	d4,d15,d1,d1
+	call	sqrtf
+.L317:
+	mov	d3,d2
+.L328:
+	movh	d15,#16128
+.L488:
+	ld.w	d0,[a10]8
+.L330:
+	sub.f	d15,d15,d0
+.L489:
+	sub.f	d0,d15,d13
+.L331:
+	sub.f	d1,d12,d9
+.L490:
+	add.f	d2,d14,d8
+.L327:
+	ld.w	d15,[a10]52
+.L332:
+	mul.f	d2,d15,d2
+.L491:
+	ld.w	d15,[a10]48
+.L333:
+	madd.f	d1,d2,d15,d1
+.L492:
+	ld.w	d15,[a10]56
+.L334:
+	madd.f	d15,d1,d15,d0
+.L335:
+	movh	d0,#16384
+.L493:
+	mul.f	d1,d15,d0
+.L336:
+	sub.f	d2,d12,d9
+.L338:
+	add.f	d4,d8,d14
+.L340:
+	movh	d0,#16128
+.L494:
+	ld.w	d15,[a10]16
+.L341:
+	sub.f	d0,d15,d0
+.L495:
+	ld.w	d15,[a10]32
+.L342:
+	add.f	d5,d0,d15
+.L344:
+	movh	d15,#16128
+.L343:
+	sub.f	d0,d15,d13
+.L496:
+	ld.w	d15,[a10]32
+.L345:
+	sub.f	d15,d0,d15
+.L346:
+	sub.f	d0,d12,d9
+.L497:
+	mul.f	d0,d1,d0
+.L498:
+	madd.f	d6,d0,d3,d15
+.L347:
+	sub.f	d15,d11,d10
+.L499:
+	add.f	d0,d8,d14
+.L500:
+	mul.f	d0,d1,d0
+.L501:
+	madd.f	d8,d0,d3,d15
+.L298:
+	add.f	d15,d9,d12
+.L502:
+	movh	d0,#16128
+.L503:
+	ld.w	d7,[a10]8
+.L348:
+	sub.f	d0,d0,d7
+.L504:
+	sub.f	d0,d0,d13
+.L505:
+	mul.f	d0,d1,d0
+.L506:
+	madd.f	d3,d0,d3,d15
+.L329:
+	ld.w	d15,[a10]40
+.L351:
+	mul.f	d0,d15,d5
+.L507:
+	ld.w	d15,[a10]44
+.L352:
+	msub.f	d0,d0,d15,d4
+.L508:
+	ld.w	d15,[a10]52
+.L353:
+	mul.f	d1,d15,d3
+.L337:
+	ld.w	d15,[a10]56
+.L354:
+	msub.f	d15,d1,d15,d8
+.L355:
+	add.f	d7,d0,d15
+.L349:
+	ld.w	d15,[a10]44
+.L356:
+	mul.f	d0,d15,d2
+.L509:
+	ld.w	d15,[a10]28
+.L357:
+	msub.f	d0,d0,d15,d5
+.L510:
+	ld.w	d15,[a10]56
+.L358:
+	mul.f	d1,d15,d6
+.L511:
+	ld.w	d15,[a10]48
+.L359:
+	msub.f	d15,d1,d15,d3
+.L360:
+	add.f	d3,d0,d15
+.L350:
+	ld.w	d15,[a10]28
+.L361:
+	mul.f	d15,d15,d4
+.L362:
+	ld.w	d0,[a10]40
+.L363:
+	msub.f	d0,d15,d0,d2
+.L364:
+	ld.w	d15,[a10]48
+.L365:
+	mul.f	d1,d15,d8
+.L512:
+	ld.w	d15,[a10]52
+.L366:
+	msub.f	d15,d1,d15,d6
+.L367:
+	add.f	d2,d0,d15
+.L339:
+	movh.a	a15,#@his(twoKi)
+	lea	a15,[a15]@los(twoKi)
+	ld.w	d15,[a15]
+.L513:
+	mov	d0,#0
+.L514:
+	cmp.f	d15,d15,d0
+	jnz.t	d15:2,.L17
+.L515:
+	movh.a	a15,#@his(integralFBx)
+	lea	a15,[a15]@los(integralFBx)
+.L516:
+	mov	d15,#0
+.L517:
+	st.w	[a15],d15
+.L518:
+	movh.a	a15,#@his(integralFBy)
+	lea	a15,[a15]@los(integralFBy)
+.L519:
+	mov	d15,#0
+.L520:
+	st.w	[a15],d15
+.L521:
+	movh.a	a15,#@his(integralFBz)
+	lea	a15,[a15]@los(integralFBz)
+.L522:
+	mov	d15,#0
+.L523:
+	st.w	[a15],d15
+.L524:
+	j	.L18
+.L17:
+	movh.a	a15,#@his(integralFBx)
+	lea	a15,[a15]@los(integralFBx)
+.L525:
+	movh.a	a2,#@his(twoKi)
+	lea	a2,[a2]@los(twoKi)
+	ld.w	d15,[a2]
+.L526:
+	mul.f	d15,d15,d7
+.L527:
+	movh.a	a2,#@his(invSampleFreq)
+	lea	a2,[a2]@los(invSampleFreq)
+	ld.w	d0,[a2]
+.L528:
+	movh.a	a2,#@his(integralFBx)
+	lea	a2,[a2]@los(integralFBx)
+	ld.w	d1,[a2]
+.L529:
+	madd.f	d15,d1,d15,d0
+	st.w	[a15],d15
+.L530:
+	movh.a	a15,#@his(integralFBy)
+	lea	a15,[a15]@los(integralFBy)
+.L531:
+	movh.a	a2,#@his(twoKi)
+	lea	a2,[a2]@los(twoKi)
+	ld.w	d15,[a2]
+.L532:
+	mul.f	d15,d15,d3
+.L533:
+	movh.a	a2,#@his(invSampleFreq)
+	lea	a2,[a2]@los(invSampleFreq)
+	ld.w	d0,[a2]
+.L534:
+	movh.a	a2,#@his(integralFBy)
+	lea	a2,[a2]@los(integralFBy)
+	ld.w	d1,[a2]
+.L535:
+	madd.f	d15,d1,d15,d0
+	st.w	[a15],d15
+.L536:
+	movh.a	a15,#@his(integralFBz)
+	lea	a15,[a15]@los(integralFBz)
+.L537:
+	movh.a	a2,#@his(twoKi)
+	lea	a2,[a2]@los(twoKi)
+	ld.w	d15,[a2]
+.L538:
+	mul.f	d15,d15,d2
+.L539:
+	movh.a	a2,#@his(invSampleFreq)
+	lea	a2,[a2]@los(invSampleFreq)
+	ld.w	d0,[a2]
+.L540:
+	movh.a	a2,#@his(integralFBz)
+	lea	a2,[a2]@los(integralFBz)
+	ld.w	d1,[a2]
+.L541:
+	madd.f	d15,d1,d15,d0
+	st.w	[a15],d15
+.L542:
+	movh.a	a15,#@his(integralFBx)
+	lea	a15,[a15]@los(integralFBx)
+	ld.w	d0,[a15]
+.L543:
+	ld.w	d15,[a10]12
+.L368:
+	add.f	d15,d15,d0
+	st.w	[a10]12,d15
+.L544:
+	movh.a	a15,#@his(integralFBy)
+	lea	a15,[a15]@los(integralFBy)
+	ld.w	d0,[a15]
+.L545:
+	ld.w	d15,[a10]20
+.L369:
+	add.f	d15,d15,d0
+	st.w	[a10]20,d15
+.L546:
+	movh.a	a15,#@his(integralFBz)
+	lea	a15,[a15]@los(integralFBz)
+	ld.w	d0,[a15]
+.L547:
+	ld.w	d15,[a10]24
+.L370:
+	add.f	d15,d15,d0
+	st.w	[a10]24,d15
+.L18:
+	movh	d0,#16256
+.L548:
+	ld.w	d15,[a10]12
+.L371:
+	madd.f	d15,d15,d7,d0
+	st.w	[a10]12,d15
+.L549:
+	movh	d0,#16256
+.L550:
+	ld.w	d15,[a10]20
+.L372:
+	madd.f	d15,d15,d3,d0
+	st.w	[a10]20,d15
+.L551:
+	movh	d0,#16256
+.L552:
+	ld.w	d15,[a10]24
+.L373:
+	madd.f	d15,d15,d2,d0
+	st.w	[a10]24,d15
+.L16:
+	movh.a	a15,#@his(invSampleFreq)
+	lea	a15,[a15]@los(invSampleFreq)
+	ld.w	d15,[a15]
+.L553:
+	movh	d0,#16128
+.L554:
+	mul.f	d0,d15,d0
+.L555:
+	ld.w	d15,[a10]12
+.L374:
+	mul.f	d2,d15,d0
+.L375:
+	movh.a	a15,#@his(invSampleFreq)
+	lea	a15,[a15]@los(invSampleFreq)
+	ld.w	d15,[a15]
+.L556:
+	movh	d0,#16128
+.L557:
+	mul.f	d0,d15,d0
+.L558:
+	ld.w	d15,[a10]20
+.L377:
+	mul.f	d3,d15,d0
+.L378:
+	movh.a	a15,#@his(invSampleFreq)
+	lea	a15,[a15]@los(invSampleFreq)
+	ld.w	d15,[a15]
+.L559:
+	movh	d0,#16128
+.L560:
+	mul.f	d0,d15,d0
+.L561:
+	ld.w	d15,[a10]24
+.L380:
+	mul.f	d4,d15,d0
+.L381:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d5,[a15]
+.L383:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d6,[a15]
+.L385:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d7,[a15]
+.L387:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	movh.a	a2,#@his(q0)
+	lea	a2,[a2]@los(q0)
+	ld.w	d15,[a2]
+.L562:
+	insn.t	d0,d6:31,d6:31
+.L563:
+	mul.f	d0,d0,d2
+.L564:
+	msub.f	d0,d0,d7,d3
+.L565:
+	movh.a	a2,#@his(q3)
+	lea	a2,[a2]@los(q3)
+	ld.w	d1,[a2]
+.L566:
+	msub.f	d0,d0,d1,d4
+.L567:
+	add.f	d15,d15,d0
+	st.w	[a15],d15
+.L568:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	movh.a	a2,#@his(q1)
+	lea	a2,[a2]@los(q1)
+	ld.w	d15,[a2]
+.L569:
+	mul.f	d0,d7,d4
+.L570:
+	madd.f	d0,d0,d5,d2
+.L571:
+	movh.a	a2,#@his(q3)
+	lea	a2,[a2]@los(q3)
+	ld.w	d1,[a2]
+.L572:
+	msub.f	d0,d0,d1,d3
+.L573:
+	add.f	d15,d15,d0
+	st.w	[a15],d15
+.L574:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	movh.a	a2,#@his(q2)
+	lea	a2,[a2]@los(q2)
+	ld.w	d15,[a2]
+.L575:
+	movh.a	a2,#@his(q3)
+	lea	a2,[a2]@los(q3)
+	ld.w	d0,[a2]
+.L576:
+	mul.f	d1,d5,d3
+.L577:
+	msub.f	d1,d1,d6,d4
+.L578:
+	madd.f	d0,d1,d0,d2
+.L579:
+	add.f	d15,d15,d0
+	st.w	[a15],d15
+.L580:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	movh.a	a2,#@his(q3)
+	lea	a2,[a2]@los(q3)
+	ld.w	d15,[a2]
+.L581:
+	mul.f	d0,d6,d3
+.L582:
+	madd.f	d0,d0,d5,d4
+.L583:
+	msub.f	d0,d0,d7,d2
+.L584:
+	add.f	d15,d15,d0
+	st.w	[a15],d15
+.L585:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d15,[a15]
+.L586:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d0,[a15]
+.L587:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d1,[a15]
+.L588:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d2,[a15]
+.L376:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d3,[a15]
+.L379:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d4,[a15]
+.L382:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d5,[a15]
+.L384:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d6,[a15]
+.L386:
+	mul.f	d5,d5,d6
+.L589:
+	madd.f	d3,d5,d3,d4
+.L590:
+	madd.f	d1,d3,d1,d2
+.L591:
+	madd.f	d4,d1,d15,d0
+	call	Mahony_invSqrt
+.L388:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	movh.a	a2,#@his(q0)
+	lea	a2,[a2]@los(q0)
+	ld.w	d15,[a2]
+.L592:
+	mul.f	d15,d15,d2
+	st.w	[a15],d15
+.L593:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	movh.a	a2,#@his(q1)
+	lea	a2,[a2]@los(q1)
+	ld.w	d15,[a2]
+.L594:
+	mul.f	d15,d15,d2
+	st.w	[a15],d15
+.L595:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	movh.a	a2,#@his(q2)
+	lea	a2,[a2]@los(q2)
+	ld.w	d15,[a2]
+.L596:
+	mul.f	d15,d15,d2
+	st.w	[a15],d15
+.L597:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	movh.a	a2,#@his(q3)
+	lea	a2,[a2]@los(q3)
+	ld.w	d15,[a2]
+.L598:
+	mul.f	d15,d15,d2
+	st.w	[a15],d15
+.L599:
+	movh.a	a15,#@his(anglesComputed)
+	lea	a15,[a15]@los(anglesComputed)
+.L600:
+	mov	d15,#0
+.L601:
+	st.b	[a15],d15
+.L13:
+	ret
+.L123:
+	
+__Mahony_update_function_end:
+	.size	Mahony_update,__Mahony_update_function_end-Mahony_update
+.L56:
+	; End of function
+	
+	.sdecl	'.text.MahonyAHRS.MahonyAHRSupdateIMU',code,cluster('MahonyAHRSupdateIMU')
+	.sect	'.text.MahonyAHRS.MahonyAHRSupdateIMU'
+	.align	2
+	
+	.global	MahonyAHRSupdateIMU
+; Function MahonyAHRSupdateIMU
+.L39:
+MahonyAHRSupdateIMU:	.type	func
+	mov	e8,d5,d4
+	mov	e10,d7,d6
+	ld.w	d12,[a10]
+.L391:
+	ld.w	d13,[a10]4
+.L393:
+	extr.u	d0,d11,#23,#8
+.L394:
+	eq	d15,d0,#0
+.L641:
+	jeq	d15,#0,.L19
+.L642:
+	extr.u	d15,d12,#23,#8
+	eq	d15,d15,#0
+	jeq	d15,#0,.L20
+.L643:
+	extr.u	d15,d13,#23,#8
+	jeq	d15,#0,.L21
+.L20:
+.L19:
+	mul.f	d15,d12,d12
+.L396:
+	madd.f	d15,d15,d11,d11
+.L397:
+	madd.f	d4,d15,d13,d13
+.L390:
+	call	Mahony_invSqrt
+.L389:
+	mul.f	d3,d11,d2
+.L398:
+	mul.f	d4,d12,d2
+.L392:
+	mul.f	d5,d13,d2
+.L395:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d15,[a15]
+.L644:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d0,[a15]
+.L645:
+	mul.f	d15,d15,d0
+.L646:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d0,[a15]
+.L647:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d1,[a15]
+.L648:
+	msub.f	d6,d15,d0,d1
+.L402:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d15,[a15]
+.L649:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d0,[a15]
+.L650:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d1,[a15]
+.L651:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d2,[a15]
+.L399:
+	mul.f	d1,d1,d2
+.L652:
+	madd.f	d7,d1,d15,d0
+.L403:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d15,[a15]
+.L653:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d0,[a15]
+.L654:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d1,[a15]
+.L655:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d2,[a15]
+.L656:
+	mul.f	d1,d1,d2
+.L657:
+	movh	d2,#16128
+.L658:
+	sub.f	d1,d1,d2
+.L659:
+	madd.f	d15,d1,d15,d0
+.L404:
+	mul.f	d0,d4,d15
+.L660:
+	msub.f	d1,d0,d5,d7
+.L406:
+	mul.f	d0,d5,d6
+.L661:
+	msub.f	d2,d0,d3,d15
+.L407:
+	mul.f	d15,d3,d7
+.L405:
+	msub.f	d4,d15,d4,d6
+.L401:
+	movh.a	a15,#@his(twoKi)
+	lea	a15,[a15]@los(twoKi)
+	ld.w	d15,[a15]
+.L662:
+	mov	d0,#0
+.L663:
+	cmp.f	d15,d15,d0
+	jnz.t	d15:2,.L22
+.L664:
+	movh.a	a15,#@his(integralFBx)
+	lea	a15,[a15]@los(integralFBx)
+.L665:
+	mov	d15,#0
+.L666:
+	st.w	[a15],d15
+.L667:
+	movh.a	a15,#@his(integralFBy)
+	lea	a15,[a15]@los(integralFBy)
+.L668:
+	mov	d15,#0
+.L669:
+	st.w	[a15],d15
+.L670:
+	movh.a	a15,#@his(integralFBz)
+	lea	a15,[a15]@los(integralFBz)
+.L671:
+	mov	d15,#0
+.L672:
+	st.w	[a15],d15
+.L673:
+	j	.L23
+.L22:
+	movh.a	a15,#@his(integralFBx)
+	lea	a15,[a15]@los(integralFBx)
+.L674:
+	movh.a	a2,#@his(twoKi)
+	lea	a2,[a2]@los(twoKi)
+	ld.w	d15,[a2]
+.L675:
+	mul.f	d15,d15,d1
+.L676:
+	movh.a	a2,#@his(invSampleFreq)
+	lea	a2,[a2]@los(invSampleFreq)
+	ld.w	d0,[a2]
+.L677:
+	movh.a	a2,#@his(integralFBx)
+	lea	a2,[a2]@los(integralFBx)
+	ld.w	d3,[a2]
+.L400:
+	madd.f	d15,d3,d15,d0
+	st.w	[a15],d15
+.L678:
+	movh.a	a15,#@his(integralFBy)
+	lea	a15,[a15]@los(integralFBy)
+.L679:
+	movh.a	a2,#@his(twoKi)
+	lea	a2,[a2]@los(twoKi)
+	ld.w	d15,[a2]
+.L680:
+	mul.f	d15,d15,d2
+.L681:
+	movh.a	a2,#@his(invSampleFreq)
+	lea	a2,[a2]@los(invSampleFreq)
+	ld.w	d0,[a2]
+.L682:
+	movh.a	a2,#@his(integralFBy)
+	lea	a2,[a2]@los(integralFBy)
+	ld.w	d3,[a2]
+.L683:
+	madd.f	d15,d3,d15,d0
+	st.w	[a15],d15
+.L684:
+	movh.a	a15,#@his(integralFBz)
+	lea	a15,[a15]@los(integralFBz)
+.L685:
+	movh.a	a2,#@his(twoKi)
+	lea	a2,[a2]@los(twoKi)
+	ld.w	d15,[a2]
+.L686:
+	mul.f	d15,d15,d4
+.L687:
+	movh.a	a2,#@his(invSampleFreq)
+	lea	a2,[a2]@los(invSampleFreq)
+	ld.w	d0,[a2]
+.L688:
+	movh.a	a2,#@his(integralFBz)
+	lea	a2,[a2]@los(integralFBz)
+	ld.w	d3,[a2]
+.L689:
+	madd.f	d15,d3,d15,d0
+	st.w	[a15],d15
+.L690:
+	movh.a	a15,#@his(integralFBx)
+	lea	a15,[a15]@los(integralFBx)
+	ld.w	d15,[a15]
+.L408:
+	add.f	d8,d8,d15
+.L691:
+	movh.a	a15,#@his(integralFBy)
+	lea	a15,[a15]@los(integralFBy)
+	ld.w	d15,[a15]
+.L409:
+	add.f	d9,d9,d15
+.L692:
+	movh.a	a15,#@his(integralFBz)
+	lea	a15,[a15]@los(integralFBz)
+	ld.w	d15,[a15]
+.L410:
+	add.f	d10,d10,d15
+.L23:
+	movh	d15,#16256
+.L411:
+	madd.f	d8,d8,d1,d15
+.L693:
+	movh	d15,#16256
+.L412:
+	madd.f	d9,d9,d2,d15
+.L694:
+	movh	d15,#16256
+.L413:
+	madd.f	d10,d10,d4,d15
+.L21:
+	movh.a	a15,#@his(invSampleFreq)
+	lea	a15,[a15]@los(invSampleFreq)
+	ld.w	d15,[a15]
+.L695:
+	movh	d0,#16128
+.L696:
+	mul.f	d15,d15,d0
+.L414:
+	mul.f	d2,d8,d15
+.L415:
+	movh.a	a15,#@his(invSampleFreq)
+	lea	a15,[a15]@los(invSampleFreq)
+	ld.w	d15,[a15]
+.L697:
+	movh	d0,#16128
+.L698:
+	mul.f	d15,d15,d0
+.L417:
+	mul.f	d3,d9,d15
+.L418:
+	movh.a	a15,#@his(invSampleFreq)
+	lea	a15,[a15]@los(invSampleFreq)
+	ld.w	d15,[a15]
+.L699:
+	movh	d0,#16128
+.L700:
+	mul.f	d15,d15,d0
+.L420:
+	mul.f	d4,d10,d15
+.L421:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d5,[a15]
+.L423:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d6,[a15]
+.L425:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d7,[a15]
+.L427:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	movh.a	a2,#@his(q0)
+	lea	a2,[a2]@los(q0)
+	ld.w	d15,[a2]
+.L701:
+	insn.t	d0,d6:31,d6:31
+.L702:
+	mul.f	d0,d0,d2
+.L703:
+	msub.f	d0,d0,d7,d3
+.L704:
+	movh.a	a2,#@his(q3)
+	lea	a2,[a2]@los(q3)
+	ld.w	d1,[a2]
+.L705:
+	msub.f	d0,d0,d1,d4
+.L706:
+	add.f	d15,d15,d0
+	st.w	[a15],d15
+.L707:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	movh.a	a2,#@his(q1)
+	lea	a2,[a2]@los(q1)
+	ld.w	d15,[a2]
+.L708:
+	mul.f	d0,d7,d4
+.L709:
+	madd.f	d0,d0,d5,d2
+.L710:
+	movh.a	a2,#@his(q3)
+	lea	a2,[a2]@los(q3)
+	ld.w	d1,[a2]
+.L711:
+	msub.f	d0,d0,d1,d3
+.L712:
+	add.f	d15,d15,d0
+	st.w	[a15],d15
+.L713:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	movh.a	a2,#@his(q2)
+	lea	a2,[a2]@los(q2)
+	ld.w	d15,[a2]
+.L714:
+	movh.a	a2,#@his(q3)
+	lea	a2,[a2]@los(q3)
+	ld.w	d0,[a2]
+.L715:
+	mul.f	d1,d5,d3
+.L716:
+	msub.f	d1,d1,d6,d4
+.L717:
+	madd.f	d0,d1,d0,d2
+.L718:
+	add.f	d15,d15,d0
+	st.w	[a15],d15
+.L719:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	movh.a	a2,#@his(q3)
+	lea	a2,[a2]@los(q3)
+	ld.w	d15,[a2]
+.L720:
+	mul.f	d0,d6,d3
+.L721:
+	madd.f	d0,d0,d5,d4
+.L722:
+	msub.f	d0,d0,d7,d2
+.L723:
+	add.f	d15,d15,d0
+	st.w	[a15],d15
+.L724:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d15,[a15]
+.L725:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d0,[a15]
+.L726:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d1,[a15]
+.L727:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d2,[a15]
+.L416:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d3,[a15]
+.L419:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d4,[a15]
+.L422:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d5,[a15]
+.L424:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d6,[a15]
+.L426:
+	mul.f	d5,d5,d6
+.L728:
+	madd.f	d3,d5,d3,d4
+.L729:
+	madd.f	d1,d3,d1,d2
+.L730:
+	madd.f	d4,d1,d15,d0
+	call	Mahony_invSqrt
+.L428:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	movh.a	a2,#@his(q0)
+	lea	a2,[a2]@los(q0)
+	ld.w	d15,[a2]
+.L731:
+	mul.f	d15,d15,d2
+	st.w	[a15],d15
+.L732:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	movh.a	a2,#@his(q1)
+	lea	a2,[a2]@los(q1)
+	ld.w	d15,[a2]
+.L733:
+	mul.f	d15,d15,d2
+	st.w	[a15],d15
+.L734:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	movh.a	a2,#@his(q2)
+	lea	a2,[a2]@los(q2)
+	ld.w	d15,[a2]
+.L735:
+	mul.f	d15,d15,d2
+	st.w	[a15],d15
+.L736:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	movh.a	a2,#@his(q3)
+	lea	a2,[a2]@los(q3)
+	ld.w	d15,[a2]
+.L737:
+	mul.f	d15,d15,d2
+	st.w	[a15],d15
+.L738:
+	ret
+.L163:
+	
+__MahonyAHRSupdateIMU_function_end:
+	.size	MahonyAHRSupdateIMU,__MahonyAHRSupdateIMU_function_end-MahonyAHRSupdateIMU
+.L66:
+	; End of function
+	
+	.sdecl	'.text.MahonyAHRS.Mahony_computeAngles',code,cluster('Mahony_computeAngles')
+	.sect	'.text.MahonyAHRS.Mahony_computeAngles'
+	.align	2
+	
+	.global	Mahony_computeAngles
+; Function Mahony_computeAngles
+.L41:
+Mahony_computeAngles:	.type	func
+	movh.a	a12,#@his(roll)
+	lea	a12,[a12]@los(roll)
+.L743:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d15,[a15]
+.L744:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d0,[a15]
+.L745:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d1,[a15]
+.L746:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d2,[a15]
+.L747:
+	mul.f	d1,d1,d2
+.L748:
+	madd.f	d4,d1,d15,d0
+	call	__f_ftod
+	mov	e8,d3,d2
+.L749:
+	movh	d15,#16128
+.L750:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d0,[a15]
+.L751:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d1,[a15]
+.L752:
+	msub.f	d15,d15,d0,d1
+.L753:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d0,[a15]
+.L754:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d1,[a15]
+.L755:
+	msub.f	d4,d15,d0,d1
+	call	__f_ftod
+	mov	e4,d9,d8
+	mov	e6,d3,d2
+	call	atan2
+.L756:
+	mov	e4,d3,d2
+	call	__d_dtof
+.L757:
+	st.w	[a12],d2
+.L758:
+	movh.a	a12,#@his(pitch)
+	lea	a12,[a12]@los(pitch)
+.L759:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d15,[a15]
+.L760:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d0,[a15]
+.L761:
+	mul.f	d15,d15,d0
+.L762:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d0,[a15]
+.L763:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d1,[a15]
+.L764:
+	msub.f	d15,d15,d0,d1
+.L765:
+	movh	d0,#49152
+.L766:
+	mul.f	d4,d15,d0
+	call	asinf
+.L767:
+	st.w	[a12],d2
+.L768:
+	movh.a	a12,#@his(yaw)
+	lea	a12,[a12]@los(yaw)
+.L769:
+	movh.a	a15,#@his(q1)
+	lea	a15,[a15]@los(q1)
+	ld.w	d15,[a15]
+.L770:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d0,[a15]
+.L771:
+	movh.a	a15,#@his(q0)
+	lea	a15,[a15]@los(q0)
+	ld.w	d1,[a15]
+.L772:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d2,[a15]
+.L773:
+	mul.f	d1,d1,d2
+.L774:
+	madd.f	d4,d1,d15,d0
+	call	__f_ftod
+	mov	e8,d3,d2
+.L775:
+	movh	d15,#16128
+.L776:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d0,[a15]
+.L777:
+	movh.a	a15,#@his(q2)
+	lea	a15,[a15]@los(q2)
+	ld.w	d1,[a15]
+.L778:
+	msub.f	d15,d15,d0,d1
+.L779:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d0,[a15]
+.L780:
+	movh.a	a15,#@his(q3)
+	lea	a15,[a15]@los(q3)
+	ld.w	d1,[a15]
+.L781:
+	msub.f	d4,d15,d0,d1
+	call	__f_ftod
+	mov	e4,d9,d8
+	mov	e6,d3,d2
+	call	atan2
+.L782:
+	mov	e4,d3,d2
+	call	__d_dtof
+.L783:
+	st.w	[a12],d2
+.L784:
+	movh.a	a15,#@his(anglesComputed)
+	lea	a15,[a15]@los(anglesComputed)
+.L785:
+	mov	d15,#1
+.L786:
+	st.b	[a15],d15
+.L787:
+	ret
+.L180:
+	
+__Mahony_computeAngles_function_end:
+	.size	Mahony_computeAngles,__Mahony_computeAngles_function_end-Mahony_computeAngles
+.L71:
+	; End of function
+	
+	.sdecl	'.text.MahonyAHRS.getRoll',code,cluster('getRoll')
+	.sect	'.text.MahonyAHRS.getRoll'
+	.align	2
+	
+	.global	getRoll
+; Function getRoll
+.L43:
+getRoll:	.type	func
+	movh.a	a15,#@his(anglesComputed)
+	lea	a15,[a15]@los(anglesComputed)
+	ld.b	d15,[a15]0
+	jne	d15,#0,.L24
+.L868:
+	call	Mahony_computeAngles
+.L24:
+	movh.a	a15,#@his(roll)
+	lea	a15,[a15]@los(roll)
+	ld.w	d15,[a15]
+.L869:
+	mov	d0,#12001
+	addih	d0,d0,#16997
+.L870:
+	mul.f	d2,d15,d0
+.L871:
+	j	.L25
+.L25:
+	ret
+.L204:
+	
+__getRoll_function_end:
+	.size	getRoll,__getRoll_function_end-getRoll
+.L81:
+	; End of function
+	
+	.sdecl	'.text.MahonyAHRS.getPitch',code,cluster('getPitch')
+	.sect	'.text.MahonyAHRS.getPitch'
+	.align	2
+	
+	.global	getPitch
+; Function getPitch
+.L45:
+getPitch:	.type	func
+	movh.a	a15,#@his(anglesComputed)
+	lea	a15,[a15]@los(anglesComputed)
+	ld.b	d15,[a15]0
+	jne	d15,#0,.L26
+.L876:
+	call	Mahony_computeAngles
+.L26:
+	movh.a	a15,#@his(pitch)
+	lea	a15,[a15]@los(pitch)
+	ld.w	d15,[a15]
+.L877:
+	mov	d0,#12001
+	addih	d0,d0,#16997
+.L878:
+	mul.f	d2,d15,d0
+.L879:
+	j	.L27
+.L27:
+	ret
+.L205:
+	
+__getPitch_function_end:
+	.size	getPitch,__getPitch_function_end-getPitch
+.L86:
+	; End of function
+	
+	.sdecl	'.text.MahonyAHRS.getYaw',code,cluster('getYaw')
+	.sect	'.text.MahonyAHRS.getYaw'
+	.align	2
+	
+	.global	getYaw
+; Function getYaw
+.L47:
+getYaw:	.type	func
+	movh.a	a15,#@his(anglesComputed)
+	lea	a15,[a15]@los(anglesComputed)
+	ld.b	d15,[a15]0
+	jne	d15,#0,.L28
+.L884:
+	call	Mahony_computeAngles
+.L28:
+	movh.a	a15,#@his(yaw)
+	lea	a15,[a15]@los(yaw)
+	ld.w	d15,[a15]
+.L885:
+	mov	d0,#12001
+	addih	d0,d0,#16997
+.L886:
+	movh	d1,#17204
+.L887:
+	madd.f	d2,d1,d15,d0
+.L888:
+	j	.L29
+.L29:
+	ret
+.L206:
+	
+__getYaw_function_end:
+	.size	getYaw,__getYaw_function_end-getYaw
+.L91:
+	; End of function
+	
+	.sdecl	'.bss.MahonyAHRS.twoKi',data,cluster('twoKi')
+	.sect	'.bss.MahonyAHRS.twoKi'
+	.global	twoKi
+	.align	2
+twoKi:	.type	object
+	.size	twoKi,4
+	.space	4
+	.sdecl	'.bss.MahonyAHRS.q0',data,cluster('q0')
+	.sect	'.bss.MahonyAHRS.q0'
+	.global	q0
+	.align	2
+q0:	.type	object
+	.size	q0,4
+	.space	4
+	.sdecl	'.bss.MahonyAHRS.q1',data,cluster('q1')
+	.sect	'.bss.MahonyAHRS.q1'
+	.global	q1
+	.align	2
+q1:	.type	object
+	.size	q1,4
+	.space	4
+	.sdecl	'.bss.MahonyAHRS.q2',data,cluster('q2')
+	.sect	'.bss.MahonyAHRS.q2'
+	.global	q2
+	.align	2
+q2:	.type	object
+	.size	q2,4
+	.space	4
+	.sdecl	'.bss.MahonyAHRS.q3',data,cluster('q3')
+	.sect	'.bss.MahonyAHRS.q3'
+	.global	q3
+	.align	2
+q3:	.type	object
+	.size	q3,4
+	.space	4
+	.sdecl	'.bss.MahonyAHRS.integralFBx',data,cluster('integralFBx')
+	.sect	'.bss.MahonyAHRS.integralFBx'
+	.global	integralFBx
+	.align	2
+integralFBx:	.type	object
+	.size	integralFBx,4
+	.space	4
+	.sdecl	'.bss.MahonyAHRS.integralFBy',data,cluster('integralFBy')
+	.sect	'.bss.MahonyAHRS.integralFBy'
+	.global	integralFBy
+	.align	2
+integralFBy:	.type	object
+	.size	integralFBy,4
+	.space	4
+	.sdecl	'.bss.MahonyAHRS.integralFBz',data,cluster('integralFBz')
+	.sect	'.bss.MahonyAHRS.integralFBz'
+	.global	integralFBz
+	.align	2
+integralFBz:	.type	object
+	.size	integralFBz,4
+	.space	4
+	.sdecl	'.bss.MahonyAHRS.invSampleFreq',data,cluster('invSampleFreq')
+	.sect	'.bss.MahonyAHRS.invSampleFreq'
+	.global	invSampleFreq
+	.align	2
+invSampleFreq:	.type	object
+	.size	invSampleFreq,4
+	.space	4
+	.sdecl	'.bss.MahonyAHRS.roll',data,cluster('roll')
+	.sect	'.bss.MahonyAHRS.roll'
+	.global	roll
+	.align	2
+roll:	.type	object
+	.size	roll,4
+	.space	4
+	.sdecl	'.bss.MahonyAHRS.pitch',data,cluster('pitch')
+	.sect	'.bss.MahonyAHRS.pitch'
+	.global	pitch
+	.align	2
+pitch:	.type	object
+	.size	pitch,4
+	.space	4
+	.sdecl	'.bss.MahonyAHRS.yaw',data,cluster('yaw')
+	.sect	'.bss.MahonyAHRS.yaw'
+	.global	yaw
+	.align	2
+yaw:	.type	object
+	.size	yaw,4
+	.space	4
+	.sdecl	'.bss.MahonyAHRS.anglesComputed',data,cluster('anglesComputed')
+	.sect	'.bss.MahonyAHRS.anglesComputed'
+	.global	anglesComputed
+anglesComputed:	.type	object
+	.size	anglesComputed,1
+	.space	1
+	.calls	'Mahony_computeAngles','__f_ftod'
+	.calls	'Mahony_computeAngles','__d_dtof'
+	.calls	'MahonyAHRSinit','Mahony_invSqrt'
+	.calls	'MahonyAHRSinit','atan2f'
+	.calls	'MahonyAHRSinit','sinf'
+	.calls	'MahonyAHRSinit','cosf'
+	.calls	'Mahony_update','MahonyAHRSupdateIMU'
+	.calls	'Mahony_update','Mahony_invSqrt'
+	.calls	'Mahony_update','sqrtf'
+	.calls	'MahonyAHRSupdateIMU','Mahony_invSqrt'
+	.calls	'Mahony_computeAngles','atan2'
+	.calls	'Mahony_computeAngles','asinf'
+	.calls	'getRoll','Mahony_computeAngles'
+	.calls	'getPitch','Mahony_computeAngles'
+	.calls	'getYaw','Mahony_computeAngles'
+	.calls	'Mahony_Init','',0
+	.calls	'Mahony_invSqrt','',0
+	.calls	'MahonyAHRSinit','',8
+	.calls	'Mahony_update','',40
+	.calls	'MahonyAHRSupdateIMU','',0
+	.calls	'Mahony_computeAngles','',0
+	.calls	'getRoll','',0
+	.calls	'getPitch','',0
+	.extern	sinf
+	.extern	cosf
+	.extern	asinf
+	.extern	atan2
+	.extern	atan2f
+	.extern	sqrtf
+	.extern	__f_ftod
+	.extern	__d_dtof
+	.calls	'getYaw','',0
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L49:
+	.word	409
+	.half	3
+	.word	.L50
+	.byte	4
+.L48:
+	.byte	1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1
+	.word	.L51
+.L124:
+	.byte	2
+	.byte	'float',0,4,4,3
+	.byte	'sinf',0,1,89,25
+	.word	169
+	.byte	1,1,1,1,4,1,89,43
+	.word	169
+	.byte	0,3
+	.byte	'cosf',0,1,92,25
+	.word	169
+	.byte	1,1,1,1,4,1,92,43
+	.word	169
+	.byte	0,3
+	.byte	'asinf',0,1,98,25
+	.word	169
+	.byte	1,1,1,1,4,1,98,43
+	.word	169
+	.byte	0,2
+	.byte	'double',0,8,4,3
+	.byte	'atan2',0,1,106,25
+	.word	257
+	.byte	1,1,1,1,4,1,106,43
+	.word	257
+	.byte	4,1,106,51
+	.word	257
+	.byte	0,3
+	.byte	'atan2f',0,1,107,25
+	.word	169
+	.byte	1,1,1,1,4,1,107,43
+	.word	169
+	.byte	4,1,107,50
+	.word	169
+	.byte	0,3
+	.byte	'sqrtf',0,1,187,1,25
+	.word	169
+	.byte	1,1,1,1,4,1,187,1,43
+	.word	169
+	.byte	0
+.L211:
+	.byte	2
+	.byte	'long int',0,4,5,5,1,6
+	.word	379
+	.byte	7
+	.byte	'__codeptr',0,2,1,1
+	.word	381
+.L213:
+	.byte	2
+	.byte	'char',0,1,6,0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L50:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,36,0,3,8,11,15,62,15,0,0,3,46,1,3,8,58,15,59,15,57,15
+	.byte	73,19,54,15,39,12,63,12,60,12,0,0,4,5,0,58,15,59,15,57,15,73,19,0,0,5,21,0,54,15,0,0,6,15,0,73,19,0,0
+	.byte	7,22,0,3,8,58,15,59,15,57,15,73,19,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L51:
+	.word	.L430-.L429
+.L429:
+	.half	3
+	.word	.L432-.L431
+.L431:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'H:\\smart_cars\\AD_APP\\AURIX Development Studio(1)\\ADS\\AURIX-Studio-1.10.2\\tools\\Compilers\\Tasking_1.1r8\\ctc\\include\\',0
+	.byte	0
+	.byte	'math.h',0,1,0,0
+	.byte	'../code/MahonyAHRS.c',0,0,0,0,0
+.L432:
+.L430:
+	.sdecl	'.debug_info',debug,cluster('Mahony_update')
+	.sect	'.debug_info'
+.L52:
+	.word	822
+	.half	3
+	.word	.L53
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1
+	.word	.L55,.L54
+	.byte	2
+	.word	.L48
+	.byte	3
+	.byte	'Mahony_update',0,1,115,6,1,1,1
+	.word	.L37,.L123,.L36
+	.byte	4
+	.byte	'gx',0,1,115,26
+	.word	.L124,.L125
+	.byte	4
+	.byte	'gy',0,1,115,36
+	.word	.L124,.L126
+	.byte	4
+	.byte	'gz',0,1,115,46
+	.word	.L124,.L127
+	.byte	4
+	.byte	'ax',0,1,115,56
+	.word	.L124,.L128
+	.byte	4
+	.byte	'ay',0,1,115,66
+	.word	.L124,.L129
+	.byte	4
+	.byte	'az',0,1,115,76
+	.word	.L124,.L130
+	.byte	4
+	.byte	'mx',0,1,115,86
+	.word	.L124,.L131
+	.byte	4
+	.byte	'my',0,1,115,96
+	.word	.L124,.L132
+	.byte	4
+	.byte	'mz',0,1,115,106
+	.word	.L124,.L133
+	.byte	5
+	.word	.L37,.L123
+	.byte	6
+	.byte	'recipNorm',0,1,117,11
+	.word	.L124,.L134
+	.byte	6
+	.byte	'q0q0',0,1,118,11
+	.word	.L124,.L135
+	.byte	6
+	.byte	'q0q1',0,1,118,17
+	.word	.L124,.L136
+	.byte	6
+	.byte	'q0q2',0,1,118,23
+	.word	.L124,.L137
+	.byte	6
+	.byte	'q0q3',0,1,118,29
+	.word	.L124,.L138
+	.byte	6
+	.byte	'q1q1',0,1,118,35
+	.word	.L124,.L139
+	.byte	6
+	.byte	'q1q2',0,1,118,41
+	.word	.L124,.L140
+	.byte	6
+	.byte	'q1q3',0,1,118,47
+	.word	.L124,.L141
+	.byte	6
+	.byte	'q2q2',0,1,118,53
+	.word	.L124,.L142
+	.byte	6
+	.byte	'q2q3',0,1,118,59
+	.word	.L124,.L143
+	.byte	6
+	.byte	'q3q3',0,1,118,65
+	.word	.L124,.L144
+	.byte	6
+	.byte	'hx',0,1,119,11
+	.word	.L124,.L145
+	.byte	6
+	.byte	'hy',0,1,119,15
+	.word	.L124,.L146
+	.byte	6
+	.byte	'bx',0,1,119,19
+	.word	.L124,.L147
+	.byte	6
+	.byte	'bz',0,1,119,23
+	.word	.L124,.L148
+	.byte	6
+	.byte	'halfvx',0,1,120,11
+	.word	.L124,.L149
+	.byte	6
+	.byte	'halfvy',0,1,120,19
+	.word	.L124,.L150
+	.byte	6
+	.byte	'halfvz',0,1,120,27
+	.word	.L124,.L151
+	.byte	6
+	.byte	'halfwx',0,1,120,35
+	.word	.L124,.L152
+	.byte	6
+	.byte	'halfwy',0,1,120,43
+	.word	.L124,.L153
+	.byte	6
+	.byte	'halfwz',0,1,120,51
+	.word	.L124,.L154
+	.byte	6
+	.byte	'halfex',0,1,121,11
+	.word	.L124,.L155
+	.byte	6
+	.byte	'halfey',0,1,121,19
+	.word	.L124,.L156
+	.byte	6
+	.byte	'halfez',0,1,121,27
+	.word	.L124,.L157
+	.byte	6
+	.byte	'qa',0,1,122,11
+	.word	.L124,.L158
+	.byte	6
+	.byte	'qb',0,1,122,15
+	.word	.L124,.L159
+	.byte	6
+	.byte	'qc',0,1,122,19
+	.word	.L124,.L160
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('Mahony_update')
+	.sect	'.debug_abbrev'
+.L53:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('Mahony_update')
+	.sect	'.debug_line'
+.L54:
+	.word	.L434-.L433
+.L433:
+	.half	3
+	.word	.L436-.L435
+.L435:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/MahonyAHRS.c',0,0,0,0,0
+.L436:
+	.byte	5,6,7,0,5,2
+	.word	.L37
+	.byte	3,242,0,1,5,11,9
+	.half	.L278-.L37
+	.byte	3,9,1,5,8,9
+	.half	.L437-.L278
+	.byte	1,5,11,9
+	.half	.L281-.L437
+	.byte	3,1,1,5,8,9
+	.half	.L438-.L281
+	.byte	1,5,11,9
+	.half	.L283-.L438
+	.byte	3,1,1,5,8,9
+	.half	.L439-.L283
+	.byte	1,5,12,9
+	.half	.L285-.L439
+	.byte	3,3,1,5,8,9
+	.half	.L440-.L285
+	.byte	1,5,28,7,9
+	.half	.L441-.L440
+	.byte	1,5,44,9
+	.half	.L442-.L441
+	.byte	1,5,45,9
+	.half	.L443-.L442
+	.byte	3,1,1,5,49,9
+	.half	.L444-.L443
+	.byte	1,5,41,9
+	.half	.L445-.L444
+	.byte	1,5,9,9
+	.half	.L264-.L445
+	.byte	3,1,1,5,14,9
+	.half	.L10-.L264
+	.byte	3,5,1,5,10,9
+	.half	.L446-.L10
+	.byte	1,5,30,7,9
+	.half	.L447-.L446
+	.byte	1,5,46,9
+	.half	.L448-.L447
+	.byte	1,5,49,9
+	.half	.L14-.L448
+	.byte	3,3,1,5,44,9
+	.half	.L449-.L14
+	.byte	1,5,54,9
+	.half	.L450-.L449
+	.byte	1,5,12,9
+	.half	.L289-.L450
+	.byte	3,1,1,9
+	.half	.L291-.L289
+	.byte	3,1,1,9
+	.half	.L451-.L291
+	.byte	3,1,1,5,49,9
+	.half	.L452-.L451
+	.byte	3,3,1,5,44,9
+	.half	.L292-.L452
+	.byte	1,5,54,9
+	.half	.L453-.L292
+	.byte	1,5,12,9
+	.half	.L454-.L453
+	.byte	3,1,1,9
+	.half	.L455-.L454
+	.byte	3,1,1,9
+	.half	.L456-.L455
+	.byte	3,1,1,5,16,9
+	.half	.L457-.L456
+	.byte	3,3,1,5,21,9
+	.half	.L293-.L457
+	.byte	1,5,19,9
+	.half	.L458-.L293
+	.byte	1,5,16,9
+	.half	.L296-.L458
+	.byte	3,1,1,5,21,9
+	.half	.L295-.L296
+	.byte	1,5,19,9
+	.half	.L459-.L295
+	.byte	1,5,16,9
+	.half	.L297-.L459
+	.byte	3,1,1,5,21,9
+	.half	.L460-.L297
+	.byte	1,5,19,9
+	.half	.L461-.L460
+	.byte	1,5,16,9
+	.half	.L299-.L461
+	.byte	3,1,1,5,21,9
+	.half	.L462-.L299
+	.byte	1,5,19,9
+	.half	.L463-.L462
+	.byte	1,5,16,9
+	.half	.L300-.L463
+	.byte	3,1,1,5,21,9
+	.half	.L464-.L300
+	.byte	1,5,19,9
+	.half	.L465-.L464
+	.byte	1,5,16,9
+	.half	.L303-.L465
+	.byte	3,1,1,5,21,9
+	.half	.L302-.L303
+	.byte	1,5,19,9
+	.half	.L466-.L302
+	.byte	1,5,16,9
+	.half	.L304-.L466
+	.byte	3,1,1,5,21,9
+	.half	.L467-.L304
+	.byte	1,5,19,9
+	.half	.L468-.L467
+	.byte	1,5,16,9
+	.half	.L305-.L468
+	.byte	3,1,1,5,21,9
+	.half	.L469-.L305
+	.byte	1,5,19,9
+	.half	.L470-.L469
+	.byte	1,5,16,9
+	.half	.L306-.L470
+	.byte	3,1,1,5,21,9
+	.half	.L471-.L306
+	.byte	1,5,19,9
+	.half	.L472-.L471
+	.byte	1,5,16,9
+	.half	.L307-.L472
+	.byte	3,1,1,5,21,9
+	.half	.L473-.L307
+	.byte	1,5,19,9
+	.half	.L474-.L473
+	.byte	1,5,82,9
+	.half	.L310-.L474
+	.byte	3,3,1,5,28,9
+	.half	.L290-.L310
+	.byte	1,5,33,9
+	.half	.L309-.L290
+	.byte	1,5,40,9
+	.half	.L475-.L309
+	.byte	1,5,61,9
+	.half	.L476-.L475
+	.byte	1,5,53,9
+	.half	.L477-.L476
+	.byte	1,5,48,9
+	.half	.L478-.L477
+	.byte	1,5,69,9
+	.half	.L479-.L478
+	.byte	1,5,14,9
+	.half	.L315-.L479
+	.byte	1,5,19,9
+	.half	.L480-.L315
+	.byte	1,5,82,9
+	.half	.L316-.L480
+	.byte	3,1,1,5,33,9
+	.half	.L481-.L316
+	.byte	1,5,49,9
+	.half	.L482-.L481
+	.byte	1,5,54,9
+	.half	.L483-.L482
+	.byte	1,5,61,9
+	.half	.L319-.L483
+	.byte	1,5,46,9
+	.half	.L484-.L319
+	.byte	1,5,41,9
+	.half	.L485-.L484
+	.byte	1,5,69,9
+	.half	.L486-.L485
+	.byte	1,5,14,9
+	.half	.L324-.L486
+	.byte	1,5,19,9
+	.half	.L487-.L324
+	.byte	1,5,33,9
+	.half	.L325-.L487
+	.byte	3,1,1,5,28,9
+	.half	.L326-.L325
+	.byte	1,5,12,9
+	.half	.L317-.L326
+	.byte	1,5,70,9
+	.half	.L328-.L317
+	.byte	3,1,1,5,75,9
+	.half	.L488-.L328
+	.byte	1,5,82,9
+	.half	.L489-.L488
+	.byte	1,5,33,9
+	.half	.L331-.L489
+	.byte	1,5,54,9
+	.half	.L490-.L331
+	.byte	1,5,46,9
+	.half	.L327-.L490
+	.byte	1,5,41,9
+	.half	.L491-.L327
+	.byte	1,5,62,9
+	.half	.L492-.L491
+	.byte	1,5,14,9
+	.half	.L335-.L492
+	.byte	1,5,19,9
+	.half	.L493-.L335
+	.byte	1,5,23,9
+	.half	.L336-.L493
+	.byte	3,3,1,9
+	.half	.L338-.L336
+	.byte	3,1,1,5,25,9
+	.half	.L340-.L338
+	.byte	3,1,1,5,23,9
+	.half	.L494-.L340
+	.byte	1,5,30,9
+	.half	.L495-.L494
+	.byte	1,5,24,9
+	.half	.L344-.L495
+	.byte	3,1,1,5,29,9
+	.half	.L343-.L344
+	.byte	1,5,36,9
+	.half	.L496-.L343
+	.byte	1,5,57,9
+	.half	.L346-.L496
+	.byte	1,5,49,9
+	.half	.L497-.L346
+	.byte	1,5,44,9
+	.half	.L498-.L497
+	.byte	1,5,29,9
+	.half	.L347-.L498
+	.byte	3,1,1,5,50,9
+	.half	.L499-.L347
+	.byte	1,5,42,9
+	.half	.L500-.L499
+	.byte	1,5,37,9
+	.half	.L501-.L500
+	.byte	1,5,29,9
+	.half	.L298-.L501
+	.byte	3,1,1,5,45,9
+	.half	.L502-.L298
+	.byte	1,5,50,9
+	.half	.L503-.L502
+	.byte	1,5,57,9
+	.half	.L504-.L503
+	.byte	1,5,42,9
+	.half	.L505-.L504
+	.byte	1,5,37,9
+	.half	.L506-.L505
+	.byte	1,5,22,9
+	.half	.L329-.L506
+	.byte	3,4,1,5,31,9
+	.half	.L507-.L329
+	.byte	1,5,52,9
+	.half	.L508-.L507
+	.byte	1,5,61,9
+	.half	.L337-.L508
+	.byte	1,5,46,9
+	.half	.L355-.L337
+	.byte	1,5,22,9
+	.half	.L349-.L355
+	.byte	3,1,1,5,31,9
+	.half	.L509-.L349
+	.byte	1,5,52,9
+	.half	.L510-.L509
+	.byte	1,5,61,9
+	.half	.L511-.L510
+	.byte	1,5,46,9
+	.half	.L360-.L511
+	.byte	1,5,22,9
+	.half	.L350-.L360
+	.byte	3,1,1,5,31,9
+	.half	.L362-.L350
+	.byte	1,5,52,9
+	.half	.L364-.L362
+	.byte	1,5,61,9
+	.half	.L512-.L364
+	.byte	1,5,46,9
+	.half	.L367-.L512
+	.byte	1,5,12,9
+	.half	.L339-.L367
+	.byte	3,3,1,5,20,9
+	.half	.L513-.L339
+	.byte	1,5,9,9
+	.half	.L514-.L513
+	.byte	1,5,13,9
+	.half	.L515-.L514
+	.byte	3,9,1,5,27,9
+	.half	.L516-.L515
+	.byte	1,5,25,9
+	.half	.L517-.L516
+	.byte	1,5,13,9
+	.half	.L518-.L517
+	.byte	3,1,1,5,27,9
+	.half	.L519-.L518
+	.byte	1,5,25,9
+	.half	.L520-.L519
+	.byte	1,5,13,9
+	.half	.L521-.L520
+	.byte	3,1,1,5,27,9
+	.half	.L522-.L521
+	.byte	1,5,25,9
+	.half	.L523-.L522
+	.byte	1,5,58,9
+	.half	.L524-.L523
+	.byte	3,119,1,5,13,9
+	.half	.L17-.L524
+	.byte	1,5,28,9
+	.half	.L525-.L17
+	.byte	1,5,34,9
+	.half	.L526-.L525
+	.byte	1,5,45,9
+	.half	.L527-.L526
+	.byte	1,5,13,9
+	.half	.L528-.L527
+	.byte	1,5,25,9
+	.half	.L529-.L528
+	.byte	1,5,13,9
+	.half	.L530-.L529
+	.byte	3,1,1,5,28,9
+	.half	.L531-.L530
+	.byte	1,5,34,9
+	.half	.L532-.L531
+	.byte	1,5,45,9
+	.half	.L533-.L532
+	.byte	1,5,13,9
+	.half	.L534-.L533
+	.byte	1,5,25,9
+	.half	.L535-.L534
+	.byte	1,5,13,9
+	.half	.L536-.L535
+	.byte	3,1,1,5,28,9
+	.half	.L537-.L536
+	.byte	1,5,34,9
+	.half	.L538-.L537
+	.byte	1,5,45,9
+	.half	.L539-.L538
+	.byte	1,5,13,9
+	.half	.L540-.L539
+	.byte	1,5,25,9
+	.half	.L541-.L540
+	.byte	1,5,19,9
+	.half	.L542-.L541
+	.byte	3,1,1,5,16,9
+	.half	.L543-.L542
+	.byte	1,5,19,9
+	.half	.L544-.L543
+	.byte	3,1,1,5,16,9
+	.half	.L545-.L544
+	.byte	1,5,19,9
+	.half	.L546-.L545
+	.byte	3,1,1,5,16,9
+	.half	.L547-.L546
+	.byte	1,5,15,9
+	.half	.L18-.L547
+	.byte	3,8,1,5,12,9
+	.half	.L548-.L18
+	.byte	1,5,15,9
+	.half	.L549-.L548
+	.byte	3,1,1,5,12,9
+	.half	.L550-.L549
+	.byte	1,5,15,9
+	.half	.L551-.L550
+	.byte	3,1,1,5,12,9
+	.half	.L552-.L551
+	.byte	1,5,19,9
+	.half	.L16-.L552
+	.byte	3,4,1,5,12,9
+	.half	.L553-.L16
+	.byte	1,5,17,9
+	.half	.L554-.L553
+	.byte	1,5,8,9
+	.half	.L555-.L554
+	.byte	1,5,19,9
+	.half	.L375-.L555
+	.byte	3,1,1,5,12,9
+	.half	.L556-.L375
+	.byte	1,5,17,9
+	.half	.L557-.L556
+	.byte	1,5,8,9
+	.half	.L558-.L557
+	.byte	1,5,19,9
+	.half	.L378-.L558
+	.byte	3,1,1,5,12,9
+	.half	.L559-.L378
+	.byte	1,5,17,9
+	.half	.L560-.L559
+	.byte	1,5,8,9
+	.half	.L561-.L560
+	.byte	1,5,10,9
+	.half	.L381-.L561
+	.byte	3,1,1,9
+	.half	.L383-.L381
+	.byte	3,1,1,9
+	.half	.L385-.L383
+	.byte	3,1,1,5,5,9
+	.half	.L387-.L385
+	.byte	3,1,1,5,12,9
+	.half	.L562-.L387
+	.byte	1,5,16,9
+	.half	.L563-.L562
+	.byte	1,5,21,9
+	.half	.L564-.L563
+	.byte	1,5,33,9
+	.half	.L565-.L564
+	.byte	1,5,31,9
+	.half	.L566-.L565
+	.byte	1,5,8,9
+	.half	.L567-.L566
+	.byte	1,5,5,9
+	.half	.L568-.L567
+	.byte	3,1,1,5,25,9
+	.half	.L569-.L568
+	.byte	1,5,20,9
+	.half	.L570-.L569
+	.byte	1,5,32,9
+	.half	.L571-.L570
+	.byte	1,5,30,9
+	.half	.L572-.L571
+	.byte	1,5,8,9
+	.half	.L573-.L572
+	.byte	1,5,5,9
+	.half	.L574-.L573
+	.byte	3,1,1,5,32,9
+	.half	.L575-.L574
+	.byte	1,5,15,9
+	.half	.L576-.L575
+	.byte	1,5,20,9
+	.half	.L577-.L576
+	.byte	1,5,30,9
+	.half	.L578-.L577
+	.byte	1,5,8,9
+	.half	.L579-.L578
+	.byte	1,5,5,9
+	.half	.L580-.L579
+	.byte	3,1,1,5,25,9
+	.half	.L581-.L580
+	.byte	1,5,20,9
+	.half	.L582-.L581
+	.byte	1,5,30,9
+	.half	.L583-.L582
+	.byte	1,5,8,9
+	.half	.L584-.L583
+	.byte	1,5,62,9
+	.half	.L585-.L584
+	.byte	3,3,1,5,67,9
+	.half	.L586-.L585
+	.byte	1,5,52,9
+	.half	.L587-.L586
+	.byte	1,5,57,9
+	.half	.L588-.L587
+	.byte	1,5,32,9
+	.half	.L376-.L588
+	.byte	1,5,37,9
+	.half	.L379-.L376
+	.byte	1,5,42,9
+	.half	.L382-.L379
+	.byte	1,5,47,9
+	.half	.L384-.L382
+	.byte	1,5,45,9
+	.half	.L386-.L384
+	.byte	1,5,40,9
+	.half	.L589-.L386
+	.byte	1,5,50,9
+	.half	.L590-.L589
+	.byte	1,5,60,9
+	.half	.L591-.L590
+	.byte	1,5,5,9
+	.half	.L388-.L591
+	.byte	3,1,1,5,8,9
+	.half	.L592-.L388
+	.byte	1,5,5,9
+	.half	.L593-.L592
+	.byte	3,1,1,5,8,9
+	.half	.L594-.L593
+	.byte	1,5,5,9
+	.half	.L595-.L594
+	.byte	3,1,1,5,8,9
+	.half	.L596-.L595
+	.byte	1,5,5,9
+	.half	.L597-.L596
+	.byte	3,1,1,5,8,9
+	.half	.L598-.L597
+	.byte	1,5,5,9
+	.half	.L599-.L598
+	.byte	3,1,1,5,22,9
+	.half	.L600-.L599
+	.byte	1,5,20,9
+	.half	.L601-.L600
+	.byte	1,5,1,9
+	.half	.L13-.L601
+	.byte	3,1,1,7,9
+	.half	.L56-.L13
+	.byte	0,1,1
+.L434:
+	.sdecl	'.debug_ranges',debug,cluster('Mahony_update')
+	.sect	'.debug_ranges'
+.L55:
+	.word	-1,.L37,0,.L56-.L37,0,0
+	.sdecl	'.debug_info',debug,cluster('Mahony_Init')
+	.sect	'.debug_info'
+.L57:
+	.word	244
+	.half	3
+	.word	.L58
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1
+	.word	.L60,.L59
+	.byte	2
+	.word	.L48
+	.byte	3
+	.byte	'Mahony_Init',0,1,28,6,1,1,1
+	.word	.L31,.L161,.L30
+	.byte	4
+	.byte	'sampleFrequency',0,1,28,24
+	.word	.L124,.L162
+	.byte	5
+	.word	.L31,.L161
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('Mahony_Init')
+	.sect	'.debug_abbrev'
+.L58:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('Mahony_Init')
+	.sect	'.debug_line'
+.L59:
+	.word	.L603-.L602
+.L602:
+	.half	3
+	.word	.L605-.L604
+.L604:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/MahonyAHRS.c',0,0,0,0,0
+.L605:
+	.byte	5,5,7,0,5,2
+	.word	.L31
+	.byte	3,29,1,5,13,9
+	.half	.L606-.L31
+	.byte	1,5,11,9
+	.half	.L607-.L606
+	.byte	1,5,5,9
+	.half	.L608-.L607
+	.byte	3,1,1,5,10,9
+	.half	.L609-.L608
+	.byte	1,5,8,9
+	.half	.L610-.L609
+	.byte	1,5,5,9
+	.half	.L611-.L610
+	.byte	3,1,1,5,10,9
+	.half	.L612-.L611
+	.byte	1,5,8,9
+	.half	.L613-.L612
+	.byte	1,5,5,9
+	.half	.L614-.L613
+	.byte	3,1,1,5,10,9
+	.half	.L615-.L614
+	.byte	1,5,8,9
+	.half	.L616-.L615
+	.byte	1,5,5,9
+	.half	.L617-.L616
+	.byte	3,1,1,5,10,9
+	.half	.L618-.L617
+	.byte	1,5,8,9
+	.half	.L619-.L618
+	.byte	1,5,5,9
+	.half	.L620-.L619
+	.byte	3,1,1,5,19,9
+	.half	.L621-.L620
+	.byte	1,5,17,9
+	.half	.L622-.L621
+	.byte	1,5,5,9
+	.half	.L623-.L622
+	.byte	3,1,1,5,19,9
+	.half	.L624-.L623
+	.byte	1,5,17,9
+	.half	.L625-.L624
+	.byte	1,5,5,9
+	.half	.L626-.L625
+	.byte	3,1,1,5,19,9
+	.half	.L627-.L626
+	.byte	1,5,17,9
+	.half	.L628-.L627
+	.byte	1,5,5,9
+	.half	.L629-.L628
+	.byte	3,1,1,5,22,9
+	.half	.L630-.L629
+	.byte	1,5,20,9
+	.half	.L631-.L630
+	.byte	1,5,5,9
+	.half	.L632-.L631
+	.byte	3,1,1,5,21,9
+	.half	.L633-.L632
+	.byte	1,5,26,9
+	.half	.L634-.L633
+	.byte	1,5,19,9
+	.half	.L635-.L634
+	.byte	1,5,1,9
+	.half	.L636-.L635
+	.byte	3,1,1,7,9
+	.half	.L61-.L636
+	.byte	0,1,1
+.L603:
+	.sdecl	'.debug_ranges',debug,cluster('Mahony_Init')
+	.sect	'.debug_ranges'
+.L60:
+	.word	-1,.L31,0,.L61-.L31,0,0
+	.sdecl	'.debug_info',debug,cluster('MahonyAHRSupdateIMU')
+	.sect	'.debug_info'
+.L62:
+	.word	513
+	.half	3
+	.word	.L63
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1
+	.word	.L65,.L64
+	.byte	2
+	.word	.L48
+	.byte	3
+	.byte	'MahonyAHRSupdateIMU',0,1,226,1,6,1,1,1
+	.word	.L39,.L163,.L38
+	.byte	4
+	.byte	'gx',0,1,226,1,32
+	.word	.L124,.L164
+	.byte	4
+	.byte	'gy',0,1,226,1,42
+	.word	.L124,.L165
+	.byte	4
+	.byte	'gz',0,1,226,1,52
+	.word	.L124,.L166
+	.byte	4
+	.byte	'ax',0,1,226,1,62
+	.word	.L124,.L167
+	.byte	4
+	.byte	'ay',0,1,226,1,72
+	.word	.L124,.L168
+	.byte	4
+	.byte	'az',0,1,226,1,82
+	.word	.L124,.L169
+	.byte	5
+	.word	.L39,.L163
+	.byte	6
+	.byte	'recipNorm',0,1,227,1,11
+	.word	.L124,.L170
+	.byte	6
+	.byte	'halfvx',0,1,228,1,11
+	.word	.L124,.L171
+	.byte	6
+	.byte	'halfvy',0,1,228,1,19
+	.word	.L124,.L172
+	.byte	6
+	.byte	'halfvz',0,1,228,1,27
+	.word	.L124,.L173
+	.byte	6
+	.byte	'halfex',0,1,229,1,11
+	.word	.L124,.L174
+	.byte	6
+	.byte	'halfey',0,1,229,1,19
+	.word	.L124,.L175
+	.byte	6
+	.byte	'halfez',0,1,229,1,27
+	.word	.L124,.L176
+	.byte	6
+	.byte	'qa',0,1,230,1,11
+	.word	.L124,.L177
+	.byte	6
+	.byte	'qb',0,1,230,1,15
+	.word	.L124,.L178
+	.byte	6
+	.byte	'qc',0,1,230,1,19
+	.word	.L124,.L179
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('MahonyAHRSupdateIMU')
+	.sect	'.debug_abbrev'
+.L63:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('MahonyAHRSupdateIMU')
+	.sect	'.debug_line'
+.L64:
+	.word	.L638-.L637
+.L637:
+	.half	3
+	.word	.L640-.L639
+.L639:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/MahonyAHRS.c',0,0,0,0,0
+.L640:
+	.byte	5,6,7,0,5,2
+	.word	.L39
+	.byte	3,225,1,1,5,14,9
+	.half	.L393-.L39
+	.byte	3,7,1,5,10,9
+	.half	.L641-.L393
+	.byte	1,5,30,7,9
+	.half	.L642-.L641
+	.byte	1,5,46,9
+	.half	.L643-.L642
+	.byte	1,5,49,9
+	.half	.L19-.L643
+	.byte	3,3,1,5,44,9
+	.half	.L396-.L19
+	.byte	1,5,54,9
+	.half	.L397-.L396
+	.byte	1,5,12,9
+	.half	.L389-.L397
+	.byte	3,1,1,9
+	.half	.L398-.L389
+	.byte	3,1,1,9
+	.half	.L392-.L398
+	.byte	3,1,1,5,18,9
+	.half	.L395-.L392
+	.byte	3,3,1,5,23,9
+	.half	.L644-.L395
+	.byte	1,5,21,9
+	.half	.L645-.L644
+	.byte	1,5,28,9
+	.half	.L646-.L645
+	.byte	1,5,33,9
+	.half	.L647-.L646
+	.byte	1,5,26,9
+	.half	.L648-.L647
+	.byte	1,5,18,9
+	.half	.L402-.L648
+	.byte	3,1,1,5,23,9
+	.half	.L649-.L402
+	.byte	1,5,28,9
+	.half	.L650-.L649
+	.byte	1,5,33,9
+	.half	.L651-.L650
+	.byte	1,5,31,9
+	.half	.L399-.L651
+	.byte	1,5,26,9
+	.half	.L652-.L399
+	.byte	1,5,35,9
+	.half	.L403-.L652
+	.byte	3,1,1,5,40,9
+	.half	.L653-.L403
+	.byte	1,5,18,9
+	.half	.L654-.L653
+	.byte	1,5,23,9
+	.half	.L655-.L654
+	.byte	1,5,21,9
+	.half	.L656-.L655
+	.byte	1,5,28,9
+	.half	.L657-.L656
+	.byte	1,5,26,9
+	.half	.L658-.L657
+	.byte	1,5,33,9
+	.half	.L659-.L658
+	.byte	1,5,22,9
+	.half	.L404-.L659
+	.byte	3,3,1,5,31,9
+	.half	.L660-.L404
+	.byte	1,5,22,9
+	.half	.L406-.L660
+	.byte	3,1,1,5,31,9
+	.half	.L661-.L406
+	.byte	1,5,22,9
+	.half	.L407-.L661
+	.byte	3,1,1,5,31,9
+	.half	.L405-.L407
+	.byte	1,5,12,9
+	.half	.L401-.L405
+	.byte	3,3,1,5,20,9
+	.half	.L662-.L401
+	.byte	1,5,9,9
+	.half	.L663-.L662
+	.byte	1,5,13,9
+	.half	.L664-.L663
+	.byte	3,9,1,5,27,9
+	.half	.L665-.L664
+	.byte	1,5,25,9
+	.half	.L666-.L665
+	.byte	1,5,13,9
+	.half	.L667-.L666
+	.byte	3,1,1,5,27,9
+	.half	.L668-.L667
+	.byte	1,5,25,9
+	.half	.L669-.L668
+	.byte	1,5,13,9
+	.half	.L670-.L669
+	.byte	3,1,1,5,27,9
+	.half	.L671-.L670
+	.byte	1,5,25,9
+	.half	.L672-.L671
+	.byte	1,5,59,9
+	.half	.L673-.L672
+	.byte	3,118,1,5,13,9
+	.half	.L22-.L673
+	.byte	1,5,28,9
+	.half	.L674-.L22
+	.byte	1,5,34,9
+	.half	.L675-.L674
+	.byte	1,5,46,9
+	.half	.L676-.L675
+	.byte	1,5,13,9
+	.half	.L677-.L676
+	.byte	1,5,25,9
+	.half	.L400-.L677
+	.byte	1,5,13,9
+	.half	.L678-.L400
+	.byte	3,1,1,5,28,9
+	.half	.L679-.L678
+	.byte	1,5,34,9
+	.half	.L680-.L679
+	.byte	1,5,46,9
+	.half	.L681-.L680
+	.byte	1,5,13,9
+	.half	.L682-.L681
+	.byte	1,5,25,9
+	.half	.L683-.L682
+	.byte	1,5,13,9
+	.half	.L684-.L683
+	.byte	3,1,1,5,28,9
+	.half	.L685-.L684
+	.byte	1,5,34,9
+	.half	.L686-.L685
+	.byte	1,5,46,9
+	.half	.L687-.L686
+	.byte	1,5,13,9
+	.half	.L688-.L687
+	.byte	1,5,25,9
+	.half	.L689-.L688
+	.byte	1,5,19,9
+	.half	.L690-.L689
+	.byte	3,1,1,5,16,9
+	.half	.L408-.L690
+	.byte	1,5,19,9
+	.half	.L691-.L408
+	.byte	3,1,1,5,16,9
+	.half	.L409-.L691
+	.byte	1,5,19,9
+	.half	.L692-.L409
+	.byte	3,1,1,5,16,9
+	.half	.L410-.L692
+	.byte	1,5,15,9
+	.half	.L23-.L410
+	.byte	3,9,1,5,12,9
+	.half	.L411-.L23
+	.byte	1,5,15,9
+	.half	.L693-.L411
+	.byte	3,1,1,5,12,9
+	.half	.L412-.L693
+	.byte	1,5,15,9
+	.half	.L694-.L412
+	.byte	3,1,1,5,12,9
+	.half	.L413-.L694
+	.byte	1,5,21,9
+	.half	.L21-.L413
+	.byte	3,4,1,5,12,9
+	.half	.L695-.L21
+	.byte	1,5,17,9
+	.half	.L696-.L695
+	.byte	1,5,8,9
+	.half	.L414-.L696
+	.byte	1,5,20,9
+	.half	.L415-.L414
+	.byte	3,1,1,5,12,9
+	.half	.L697-.L415
+	.byte	1,5,18,9
+	.half	.L698-.L697
+	.byte	1,5,8,9
+	.half	.L417-.L698
+	.byte	1,5,20,9
+	.half	.L418-.L417
+	.byte	3,1,1,5,12,9
+	.half	.L699-.L418
+	.byte	1,5,18,9
+	.half	.L700-.L699
+	.byte	1,5,8,9
+	.half	.L420-.L700
+	.byte	1,5,10,9
+	.half	.L421-.L420
+	.byte	3,1,1,9
+	.half	.L423-.L421
+	.byte	3,1,1,9
+	.half	.L425-.L423
+	.byte	3,1,1,5,5,9
+	.half	.L427-.L425
+	.byte	3,2,1,5,12,9
+	.half	.L701-.L427
+	.byte	1,5,16,9
+	.half	.L702-.L701
+	.byte	1,5,21,9
+	.half	.L703-.L702
+	.byte	1,5,33,9
+	.half	.L704-.L703
+	.byte	1,5,31,9
+	.half	.L705-.L704
+	.byte	1,5,8,9
+	.half	.L706-.L705
+	.byte	1,5,5,9
+	.half	.L707-.L706
+	.byte	3,1,1,5,25,9
+	.half	.L708-.L707
+	.byte	1,5,20,9
+	.half	.L709-.L708
+	.byte	1,5,32,9
+	.half	.L710-.L709
+	.byte	1,5,30,9
+	.half	.L711-.L710
+	.byte	1,5,8,9
+	.half	.L712-.L711
+	.byte	1,5,5,9
+	.half	.L713-.L712
+	.byte	3,1,1,5,32,9
+	.half	.L714-.L713
+	.byte	1,5,15,9
+	.half	.L715-.L714
+	.byte	1,5,20,9
+	.half	.L716-.L715
+	.byte	1,5,30,9
+	.half	.L717-.L716
+	.byte	1,5,8,9
+	.half	.L718-.L717
+	.byte	1,5,5,9
+	.half	.L719-.L718
+	.byte	3,1,1,5,25,9
+	.half	.L720-.L719
+	.byte	1,5,20,9
+	.half	.L721-.L720
+	.byte	1,5,30,9
+	.half	.L722-.L721
+	.byte	1,5,8,9
+	.half	.L723-.L722
+	.byte	1,5,62,9
+	.half	.L724-.L723
+	.byte	3,3,1,5,67,9
+	.half	.L725-.L724
+	.byte	1,5,52,9
+	.half	.L726-.L725
+	.byte	1,5,57,9
+	.half	.L727-.L726
+	.byte	1,5,32,9
+	.half	.L416-.L727
+	.byte	1,5,37,9
+	.half	.L419-.L416
+	.byte	1,5,42,9
+	.half	.L422-.L419
+	.byte	1,5,47,9
+	.half	.L424-.L422
+	.byte	1,5,45,9
+	.half	.L426-.L424
+	.byte	1,5,40,9
+	.half	.L728-.L426
+	.byte	1,5,50,9
+	.half	.L729-.L728
+	.byte	1,5,60,9
+	.half	.L730-.L729
+	.byte	1,5,5,9
+	.half	.L428-.L730
+	.byte	3,1,1,5,8,9
+	.half	.L731-.L428
+	.byte	1,5,5,9
+	.half	.L732-.L731
+	.byte	3,1,1,5,8,9
+	.half	.L733-.L732
+	.byte	1,5,5,9
+	.half	.L734-.L733
+	.byte	3,1,1,5,8,9
+	.half	.L735-.L734
+	.byte	1,5,5,9
+	.half	.L736-.L735
+	.byte	3,1,1,5,8,9
+	.half	.L737-.L736
+	.byte	1,5,1,9
+	.half	.L738-.L737
+	.byte	3,1,1,7,9
+	.half	.L66-.L738
+	.byte	0,1,1
+.L638:
+	.sdecl	'.debug_ranges',debug,cluster('MahonyAHRSupdateIMU')
+	.sect	'.debug_ranges'
+.L65:
+	.word	-1,.L39,0,.L66-.L39,0,0
+	.sdecl	'.debug_info',debug,cluster('Mahony_computeAngles')
+	.sect	'.debug_info'
+.L67:
+	.word	226
+	.half	3
+	.word	.L68
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1
+	.word	.L70,.L69
+	.byte	2
+	.word	.L48
+	.byte	3
+	.byte	'Mahony_computeAngles',0,1,165,2,6,1,1,1
+	.word	.L41,.L180,.L40
+	.byte	4
+	.word	.L41,.L180
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('Mahony_computeAngles')
+	.sect	'.debug_abbrev'
+.L68:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('Mahony_computeAngles')
+	.sect	'.debug_line'
+.L69:
+	.word	.L740-.L739
+.L739:
+	.half	3
+	.word	.L742-.L741
+.L741:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/MahonyAHRS.c',0,0,0,0,0
+.L742:
+	.byte	5,5,7,0,5,2
+	.word	.L41
+	.byte	3,166,2,1,5,18,9
+	.half	.L743-.L41
+	.byte	1,5,21,9
+	.half	.L744-.L743
+	.byte	1,5,26,9
+	.half	.L745-.L744
+	.byte	1,5,29,9
+	.half	.L746-.L745
+	.byte	1,5,28,9
+	.half	.L747-.L746
+	.byte	1,5,24,9
+	.half	.L748-.L747
+	.byte	1,5,33,9
+	.half	.L749-.L748
+	.byte	1,5,40,9
+	.half	.L750-.L749
+	.byte	1,5,43,9
+	.half	.L751-.L750
+	.byte	1,5,38,9
+	.half	.L752-.L751
+	.byte	1,5,48,9
+	.half	.L753-.L752
+	.byte	1,5,51,9
+	.half	.L754-.L753
+	.byte	1,5,46,9
+	.half	.L755-.L754
+	.byte	1,5,17,9
+	.half	.L756-.L755
+	.byte	1,5,10,9
+	.half	.L757-.L756
+	.byte	1,5,5,9
+	.half	.L758-.L757
+	.byte	3,1,1,5,28,9
+	.half	.L759-.L758
+	.byte	1,5,31,9
+	.half	.L760-.L759
+	.byte	1,5,30,9
+	.half	.L761-.L760
+	.byte	1,5,36,9
+	.half	.L762-.L761
+	.byte	1,5,39,9
+	.half	.L763-.L762
+	.byte	1,5,34,9
+	.half	.L764-.L763
+	.byte	1,5,19,9
+	.half	.L765-.L764
+	.byte	1,5,34,9
+	.half	.L766-.L765
+	.byte	1,5,11,9
+	.half	.L767-.L766
+	.byte	1,5,5,9
+	.half	.L768-.L767
+	.byte	3,1,1,5,17,9
+	.half	.L769-.L768
+	.byte	1,5,20,9
+	.half	.L770-.L769
+	.byte	1,5,25,9
+	.half	.L771-.L770
+	.byte	1,5,28,9
+	.half	.L772-.L771
+	.byte	1,5,27,9
+	.half	.L773-.L772
+	.byte	1,5,23,9
+	.half	.L774-.L773
+	.byte	1,5,32,9
+	.half	.L775-.L774
+	.byte	1,5,39,9
+	.half	.L776-.L775
+	.byte	1,5,42,9
+	.half	.L777-.L776
+	.byte	1,5,37,9
+	.half	.L778-.L777
+	.byte	1,5,47,9
+	.half	.L779-.L778
+	.byte	1,5,50,9
+	.half	.L780-.L779
+	.byte	1,5,45,9
+	.half	.L781-.L780
+	.byte	1,5,16,9
+	.half	.L782-.L781
+	.byte	1,5,9,9
+	.half	.L783-.L782
+	.byte	1,5,5,9
+	.half	.L784-.L783
+	.byte	3,1,1,5,22,9
+	.half	.L785-.L784
+	.byte	1,5,20,9
+	.half	.L786-.L785
+	.byte	1,5,1,9
+	.half	.L787-.L786
+	.byte	3,1,1,7,9
+	.half	.L71-.L787
+	.byte	0,1,1
+.L740:
+	.sdecl	'.debug_ranges',debug,cluster('Mahony_computeAngles')
+	.sect	'.debug_ranges'
+.L70:
+	.word	-1,.L41,0,.L71-.L41,0,0
+	.sdecl	'.debug_info',debug,cluster('MahonyAHRSinit')
+	.sect	'.debug_info'
+.L72:
+	.word	614
+	.half	3
+	.word	.L73
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1
+	.word	.L75,.L74
+	.byte	2
+	.word	.L48
+	.byte	3
+	.byte	'MahonyAHRSinit',0,1,56,6,1,1,1
+	.word	.L35,.L181,.L34
+	.byte	4
+	.byte	'ax',0,1,56,27
+	.word	.L124,.L182
+	.byte	4
+	.byte	'ay',0,1,56,37
+	.word	.L124,.L183
+	.byte	4
+	.byte	'az',0,1,56,47
+	.word	.L124,.L184
+	.byte	4
+	.byte	'mx',0,1,56,57
+	.word	.L124,.L185
+	.byte	4
+	.byte	'my',0,1,56,67
+	.word	.L124,.L186
+	.byte	4
+	.byte	'mz',0,1,56,77
+	.word	.L124,.L187
+	.byte	5
+	.word	.L35,.L181
+	.byte	6
+	.byte	'recipNorm',0,1,58,11
+	.word	.L124,.L188
+	.byte	6
+	.byte	'init_yaw',0,1,59,11
+	.word	.L124,.L189
+	.byte	6
+	.byte	'init_pitch',0,1,59,21
+	.word	.L124,.L190
+	.byte	6
+	.byte	'init_roll',0,1,59,33
+	.word	.L124,.L191
+	.byte	6
+	.byte	'cr2',0,1,60,11
+	.word	.L124,.L192
+	.byte	6
+	.byte	'cp2',0,1,60,16
+	.word	.L124,.L193
+	.byte	6
+	.byte	'cy2',0,1,60,21
+	.word	.L124,.L194
+	.byte	6
+	.byte	'sr2',0,1,60,26
+	.word	.L124,.L195
+	.byte	6
+	.byte	'sp2',0,1,60,31
+	.word	.L124,.L196
+	.byte	6
+	.byte	'sy2',0,1,60,36
+	.word	.L124,.L197
+	.byte	6
+	.byte	'sin_roll',0,1,61,11
+	.word	.L124,.L198
+	.byte	6
+	.byte	'cos_roll',0,1,61,21
+	.word	.L124,.L199
+	.byte	6
+	.byte	'sin_pitch',0,1,61,31
+	.word	.L124,.L200
+	.byte	6
+	.byte	'cos_pitch',0,1,61,42
+	.word	.L124,.L201
+	.byte	6
+	.byte	'magX',0,1,62,11
+	.word	.L124,.L202
+	.byte	6
+	.byte	'magY',0,1,62,17
+	.word	.L124,.L203
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('MahonyAHRSinit')
+	.sect	'.debug_abbrev'
+.L73:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('MahonyAHRSinit')
+	.sect	'.debug_line'
+.L74:
+	.word	.L789-.L788
+.L788:
+	.half	3
+	.word	.L791-.L790
+.L790:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/MahonyAHRS.c',0,0,0,0,0
+.L791:
+	.byte	5,6,7,0,5,2
+	.word	.L35
+	.byte	3,55,1,5,45,9
+	.half	.L232-.L35
+	.byte	3,8,1,5,40,9
+	.half	.L792-.L232
+	.byte	1,5,50,9
+	.half	.L793-.L792
+	.byte	1,5,8,9
+	.half	.L221-.L793
+	.byte	3,1,1,9
+	.half	.L794-.L221
+	.byte	3,1,1,9
+	.half	.L225-.L794
+	.byte	3,1,1,5,12,9
+	.half	.L795-.L225
+	.byte	3,2,1,5,8,9
+	.half	.L796-.L795
+	.byte	1,5,28,7,9
+	.half	.L797-.L796
+	.byte	1,5,44,9
+	.half	.L798-.L797
+	.byte	1,5,49,9
+	.half	.L799-.L798
+	.byte	3,2,1,5,44,9
+	.half	.L800-.L799
+	.byte	1,5,54,9
+	.half	.L801-.L800
+	.byte	1,5,12,9
+	.half	.L802-.L801
+	.byte	3,1,1,9
+	.half	.L803-.L802
+	.byte	3,1,1,9
+	.half	.L804-.L803
+	.byte	3,1,1,5,25,9
+	.half	.L3-.L804
+	.byte	3,3,1,5,30,9
+	.half	.L805-.L3
+	.byte	1,5,16,9
+	.half	.L236-.L805
+	.byte	1,5,28,9
+	.half	.L238-.L236
+	.byte	3,1,1,5,15,9
+	.half	.L237-.L238
+	.byte	1,5,22,9
+	.half	.L223-.L237
+	.byte	3,2,1,5,15,9
+	.half	.L241-.L223
+	.byte	1,5,22,9
+	.half	.L227-.L241
+	.byte	3,1,1,5,15,9
+	.half	.L242-.L227
+	.byte	1,5,22,9
+	.half	.L234-.L242
+	.byte	3,1,1,5,15,9
+	.half	.L245-.L234
+	.byte	1,5,22,9
+	.half	.L249-.L245
+	.byte	3,1,1,5,12,9
+	.half	.L248-.L249
+	.byte	3,2,1,5,8,9
+	.half	.L806-.L248
+	.byte	1,5,28,7,9
+	.half	.L807-.L806
+	.byte	1,5,44,9
+	.half	.L808-.L807
+	.byte	1,5,64,9
+	.half	.L809-.L808
+	.byte	3,2,1,5,36,9
+	.half	.L810-.L809
+	.byte	1,5,48,9
+	.half	.L811-.L810
+	.byte	1,5,31,9
+	.half	.L812-.L811
+	.byte	1,5,59,9
+	.half	.L813-.L812
+	.byte	1,5,19,9
+	.half	.L253-.L813
+	.byte	3,1,1,5,30,9
+	.half	.L814-.L253
+	.byte	1,5,28,9
+	.half	.L254-.L814
+	.byte	3,1,1,5,35,9
+	.half	.L815-.L254
+	.byte	1,5,19,9
+	.half	.L251-.L815
+	.byte	1,5,86,9
+	.half	.L233-.L251
+	.byte	3,126,1,5,17,9
+	.half	.L6-.L233
+	.byte	3,6,1,5,28,9
+	.half	.L9-.L6
+	.byte	3,3,1,5,26,9
+	.half	.L816-.L9
+	.byte	1,5,9,9
+	.half	.L255-.L816
+	.byte	1,5,29,9
+	.half	.L231-.L255
+	.byte	3,1,1,5,27,9
+	.half	.L817-.L231
+	.byte	1,5,9,9
+	.half	.L256-.L817
+	.byte	1,5,27,9
+	.half	.L229-.L256
+	.byte	3,1,1,5,25,9
+	.half	.L818-.L229
+	.byte	1,5,9,9
+	.half	.L257-.L818
+	.byte	1,5,28,9
+	.half	.L243-.L257
+	.byte	3,1,1,5,26,9
+	.half	.L819-.L243
+	.byte	1,5,9,9
+	.half	.L258-.L819
+	.byte	1,5,29,9
+	.half	.L240-.L258
+	.byte	3,1,1,5,27,9
+	.half	.L820-.L240
+	.byte	1,5,9,9
+	.half	.L259-.L820
+	.byte	1,5,27,9
+	.half	.L246-.L259
+	.byte	3,1,1,5,25,9
+	.half	.L821-.L246
+	.byte	1,5,5,9
+	.half	.L260-.L821
+	.byte	3,2,1,5,14,9
+	.half	.L822-.L260
+	.byte	1,5,32,9
+	.half	.L823-.L822
+	.byte	1,5,38,9
+	.half	.L824-.L823
+	.byte	1,5,26,9
+	.half	.L825-.L824
+	.byte	1,5,8,9
+	.half	.L826-.L825
+	.byte	1,5,5,9
+	.half	.L827-.L826
+	.byte	3,1,1,5,13,9
+	.half	.L828-.L827
+	.byte	1,5,19,9
+	.half	.L829-.L828
+	.byte	1,5,31,9
+	.half	.L830-.L829
+	.byte	1,5,25,9
+	.half	.L831-.L830
+	.byte	1,5,7,9
+	.half	.L832-.L831
+	.byte	1,5,5,9
+	.half	.L833-.L832
+	.byte	3,1,1,5,14,9
+	.half	.L834-.L833
+	.byte	1,5,32,9
+	.half	.L835-.L834
+	.byte	1,5,38,9
+	.half	.L836-.L835
+	.byte	1,5,26,9
+	.half	.L837-.L836
+	.byte	1,5,8,9
+	.half	.L838-.L837
+	.byte	1,5,5,9
+	.half	.L839-.L838
+	.byte	3,1,1,5,13,9
+	.half	.L840-.L839
+	.byte	1,5,19,9
+	.half	.L841-.L840
+	.byte	1,5,31,9
+	.half	.L842-.L841
+	.byte	1,5,25,9
+	.half	.L843-.L842
+	.byte	1,5,7,9
+	.half	.L844-.L843
+	.byte	1,5,62,9
+	.half	.L845-.L844
+	.byte	3,3,1,5,67,9
+	.half	.L846-.L845
+	.byte	1,5,52,9
+	.half	.L847-.L846
+	.byte	1,5,57,9
+	.half	.L848-.L847
+	.byte	1,5,32,9
+	.half	.L261-.L848
+	.byte	1,5,37,9
+	.half	.L849-.L261
+	.byte	1,5,42,9
+	.half	.L850-.L849
+	.byte	1,5,47,9
+	.half	.L851-.L850
+	.byte	1,5,45,9
+	.half	.L852-.L851
+	.byte	1,5,40,9
+	.half	.L853-.L852
+	.byte	1,5,50,9
+	.half	.L854-.L853
+	.byte	1,5,60,9
+	.half	.L855-.L854
+	.byte	1,5,5,9
+	.half	.L262-.L855
+	.byte	3,1,1,5,8,9
+	.half	.L856-.L262
+	.byte	1,5,5,9
+	.half	.L857-.L856
+	.byte	3,1,1,5,8,9
+	.half	.L858-.L857
+	.byte	1,5,5,9
+	.half	.L859-.L858
+	.byte	3,1,1,5,8,9
+	.half	.L860-.L859
+	.byte	1,5,5,9
+	.half	.L861-.L860
+	.byte	3,1,1,5,8,9
+	.half	.L862-.L861
+	.byte	1,5,1,9
+	.half	.L863-.L862
+	.byte	3,1,1,7,9
+	.half	.L76-.L863
+	.byte	0,1,1
+.L789:
+	.sdecl	'.debug_ranges',debug,cluster('MahonyAHRSinit')
+	.sect	'.debug_ranges'
+.L75:
+	.word	-1,.L35,0,.L76-.L35,0,0
+	.sdecl	'.debug_info',debug,cluster('getRoll')
+	.sect	'.debug_info'
+.L77:
+	.word	217
+	.half	3
+	.word	.L78
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1
+	.word	.L80,.L79
+	.byte	2
+	.word	.L48
+	.byte	3
+	.byte	'getRoll',0,1,172,2,7
+	.word	.L124
+	.byte	1,1,1
+	.word	.L43,.L204,.L42
+	.byte	4
+	.word	.L43,.L204
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('getRoll')
+	.sect	'.debug_abbrev'
+.L78:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('getRoll')
+	.sect	'.debug_line'
+.L79:
+	.word	.L865-.L864
+.L864:
+	.half	3
+	.word	.L867-.L866
+.L866:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/MahonyAHRS.c',0,0,0,0,0
+.L867:
+	.byte	5,10,7,0,5,2
+	.word	.L43
+	.byte	3,172,2,1,5,46,9
+	.half	.L868-.L43
+	.byte	1,5,12,9
+	.half	.L24-.L868
+	.byte	3,1,1,5,19,9
+	.half	.L869-.L24
+	.byte	1,5,17,9
+	.half	.L870-.L869
+	.byte	1,5,5,9
+	.half	.L871-.L870
+	.byte	1,5,1,9
+	.half	.L25-.L871
+	.byte	3,1,1,7,9
+	.half	.L81-.L25
+	.byte	0,1,1
+.L865:
+	.sdecl	'.debug_ranges',debug,cluster('getRoll')
+	.sect	'.debug_ranges'
+.L80:
+	.word	-1,.L43,0,.L81-.L43,0,0
+	.sdecl	'.debug_info',debug,cluster('getPitch')
+	.sect	'.debug_info'
+.L82:
+	.word	218
+	.half	3
+	.word	.L83
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1
+	.word	.L85,.L84
+	.byte	2
+	.word	.L48
+	.byte	3
+	.byte	'getPitch',0,1,176,2,7
+	.word	.L124
+	.byte	1,1,1
+	.word	.L45,.L205,.L44
+	.byte	4
+	.word	.L45,.L205
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('getPitch')
+	.sect	'.debug_abbrev'
+.L83:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('getPitch')
+	.sect	'.debug_line'
+.L84:
+	.word	.L873-.L872
+.L872:
+	.half	3
+	.word	.L875-.L874
+.L874:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/MahonyAHRS.c',0,0,0,0,0
+.L875:
+	.byte	5,10,7,0,5,2
+	.word	.L45
+	.byte	3,176,2,1,5,46,9
+	.half	.L876-.L45
+	.byte	1,5,12,9
+	.half	.L26-.L876
+	.byte	3,1,1,5,20,9
+	.half	.L877-.L26
+	.byte	1,5,18,9
+	.half	.L878-.L877
+	.byte	1,5,5,9
+	.half	.L879-.L878
+	.byte	1,5,1,9
+	.half	.L27-.L879
+	.byte	3,1,1,7,9
+	.half	.L86-.L27
+	.byte	0,1,1
+.L873:
+	.sdecl	'.debug_ranges',debug,cluster('getPitch')
+	.sect	'.debug_ranges'
+.L85:
+	.word	-1,.L45,0,.L86-.L45,0,0
+	.sdecl	'.debug_info',debug,cluster('getYaw')
+	.sect	'.debug_info'
+.L87:
+	.word	216
+	.half	3
+	.word	.L88
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1
+	.word	.L90,.L89
+	.byte	2
+	.word	.L48
+	.byte	3
+	.byte	'getYaw',0,1,180,2,7
+	.word	.L124
+	.byte	1,1,1
+	.word	.L47,.L206,.L46
+	.byte	4
+	.word	.L47,.L206
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('getYaw')
+	.sect	'.debug_abbrev'
+.L88:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('getYaw')
+	.sect	'.debug_line'
+.L89:
+	.word	.L881-.L880
+.L880:
+	.half	3
+	.word	.L883-.L882
+.L882:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/MahonyAHRS.c',0,0,0,0,0
+.L883:
+	.byte	5,10,7,0,5,2
+	.word	.L47
+	.byte	3,180,2,1,5,46,9
+	.half	.L884-.L47
+	.byte	1,5,12,9
+	.half	.L28-.L884
+	.byte	3,1,1,5,18,9
+	.half	.L885-.L28
+	.byte	1,5,30,9
+	.half	.L886-.L885
+	.byte	1,5,28,9
+	.half	.L887-.L886
+	.byte	1,5,5,9
+	.half	.L888-.L887
+	.byte	1,5,1,9
+	.half	.L29-.L888
+	.byte	3,1,1,7,9
+	.half	.L91-.L29
+	.byte	0,1,1
+.L881:
+	.sdecl	'.debug_ranges',debug,cluster('getYaw')
+	.sect	'.debug_ranges'
+.L90:
+	.word	-1,.L47,0,.L91-.L47,0,0
+	.sdecl	'.debug_info',debug,cluster('Mahony_invSqrt')
+	.sect	'.debug_info'
+.L92:
+	.word	284
+	.half	3
+	.word	.L93
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1
+	.word	.L95,.L94
+	.byte	2
+	.word	.L48
+	.byte	3
+	.byte	'Mahony_invSqrt',0,1,44,7
+	.word	.L124
+	.byte	1,1,1
+	.word	.L33,.L207,.L32
+	.byte	4
+	.byte	'x',0,1,44,28
+	.word	.L124,.L208
+	.byte	5
+	.word	.L33,.L207
+	.byte	6
+	.byte	'halfx',0,1,46,11
+	.word	.L124,.L209
+	.byte	6
+	.byte	'y',0,1,47,11
+	.word	.L124,.L210
+	.byte	6
+	.byte	'i',0,1,48,10
+	.word	.L211,.L212
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('Mahony_invSqrt')
+	.sect	'.debug_abbrev'
+.L93:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('Mahony_invSqrt')
+	.sect	'.debug_line'
+.L94:
+	.word	.L890-.L889
+.L889:
+	.half	3
+	.word	.L892-.L891
+.L891:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/MahonyAHRS.c',0,0,0,0,0
+.L892:
+	.byte	5,19,7,0,5,2
+	.word	.L33
+	.byte	3,45,1,5,24,9
+	.half	.L893-.L33
+	.byte	1,5,9,9
+	.half	.L215-.L893
+	.byte	3,3,1,5,24,9
+	.half	.L894-.L215
+	.byte	1,5,20,9
+	.half	.L214-.L894
+	.byte	1,5,14,9
+	.half	.L895-.L214
+	.byte	3,2,1,5,28,9
+	.half	.L896-.L895
+	.byte	1,5,19,9
+	.half	.L897-.L896
+	.byte	1,5,11,9
+	.half	.L898-.L897
+	.byte	1,5,14,9
+	.half	.L217-.L898
+	.byte	3,1,1,5,28,9
+	.half	.L899-.L217
+	.byte	1,5,19,9
+	.half	.L216-.L899
+	.byte	1,5,11,9
+	.half	.L900-.L216
+	.byte	1,5,5,9
+	.half	.L218-.L900
+	.byte	3,1,1,5,1,9
+	.half	.L2-.L218
+	.byte	3,1,1,7,9
+	.half	.L96-.L2
+	.byte	0,1,1
+.L890:
+	.sdecl	'.debug_ranges',debug,cluster('Mahony_invSqrt')
+	.sect	'.debug_ranges'
+.L95:
+	.word	-1,.L33,0,.L96-.L33,0,0
+	.sdecl	'.debug_info',debug,cluster('twoKi')
+	.sect	'.debug_info'
+.L97:
+	.word	188
+	.half	3
+	.word	.L98
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1,2
+	.word	.L48
+	.byte	3
+	.byte	'twoKi',0,2,17,7
+	.word	.L124
+	.byte	1,5,3
+	.word	twoKi
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('twoKi')
+	.sect	'.debug_abbrev'
+.L98:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('q0')
+	.sect	'.debug_info'
+.L99:
+	.word	185
+	.half	3
+	.word	.L100
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1,2
+	.word	.L48
+	.byte	3
+	.byte	'q0',0,2,18,7
+	.word	.L124
+	.byte	1,5,3
+	.word	q0
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('q0')
+	.sect	'.debug_abbrev'
+.L100:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('q1')
+	.sect	'.debug_info'
+.L101:
+	.word	185
+	.half	3
+	.word	.L102
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1,2
+	.word	.L48
+	.byte	3
+	.byte	'q1',0,2,18,11
+	.word	.L124
+	.byte	1,5,3
+	.word	q1
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('q1')
+	.sect	'.debug_abbrev'
+.L102:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('q2')
+	.sect	'.debug_info'
+.L103:
+	.word	185
+	.half	3
+	.word	.L104
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1,2
+	.word	.L48
+	.byte	3
+	.byte	'q2',0,2,18,15
+	.word	.L124
+	.byte	1,5,3
+	.word	q2
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('q2')
+	.sect	'.debug_abbrev'
+.L104:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('q3')
+	.sect	'.debug_info'
+.L105:
+	.word	185
+	.half	3
+	.word	.L106
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1,2
+	.word	.L48
+	.byte	3
+	.byte	'q3',0,2,18,19
+	.word	.L124
+	.byte	1,5,3
+	.word	q3
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('q3')
+	.sect	'.debug_abbrev'
+.L106:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('integralFBx')
+	.sect	'.debug_info'
+.L107:
+	.word	194
+	.half	3
+	.word	.L108
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1,2
+	.word	.L48
+	.byte	3
+	.byte	'integralFBx',0,2,19,7
+	.word	.L124
+	.byte	1,5,3
+	.word	integralFBx
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('integralFBx')
+	.sect	'.debug_abbrev'
+.L108:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('integralFBy')
+	.sect	'.debug_info'
+.L109:
+	.word	194
+	.half	3
+	.word	.L110
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1,2
+	.word	.L48
+	.byte	3
+	.byte	'integralFBy',0,2,19,20
+	.word	.L124
+	.byte	1,5,3
+	.word	integralFBy
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('integralFBy')
+	.sect	'.debug_abbrev'
+.L110:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('integralFBz')
+	.sect	'.debug_info'
+.L111:
+	.word	194
+	.half	3
+	.word	.L112
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1,2
+	.word	.L48
+	.byte	3
+	.byte	'integralFBz',0,2,19,33
+	.word	.L124
+	.byte	1,5,3
+	.word	integralFBz
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('integralFBz')
+	.sect	'.debug_abbrev'
+.L112:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('invSampleFreq')
+	.sect	'.debug_info'
+.L113:
+	.word	196
+	.half	3
+	.word	.L114
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1,2
+	.word	.L48
+	.byte	3
+	.byte	'invSampleFreq',0,2,20,7
+	.word	.L124
+	.byte	1,5,3
+	.word	invSampleFreq
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('invSampleFreq')
+	.sect	'.debug_abbrev'
+.L114:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('roll')
+	.sect	'.debug_info'
+.L115:
+	.word	187
+	.half	3
+	.word	.L116
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1,2
+	.word	.L48
+	.byte	3
+	.byte	'roll',0,2,21,7
+	.word	.L124
+	.byte	1,5,3
+	.word	roll
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('roll')
+	.sect	'.debug_abbrev'
+.L116:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('pitch')
+	.sect	'.debug_info'
+.L117:
+	.word	188
+	.half	3
+	.word	.L118
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1,2
+	.word	.L48
+	.byte	3
+	.byte	'pitch',0,2,21,13
+	.word	.L124
+	.byte	1,5,3
+	.word	pitch
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('pitch')
+	.sect	'.debug_abbrev'
+.L118:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('yaw')
+	.sect	'.debug_info'
+.L119:
+	.word	186
+	.half	3
+	.word	.L120
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1,2
+	.word	.L48
+	.byte	3
+	.byte	'yaw',0,2,21,20
+	.word	.L124
+	.byte	1,5,3
+	.word	yaw
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('yaw')
+	.sect	'.debug_abbrev'
+.L120:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('anglesComputed')
+	.sect	'.debug_info'
+.L121:
+	.word	197
+	.half	3
+	.word	.L122
+	.byte	4,1
+	.byte	'../code/MahonyAHRS.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'H:\\smart_cars_example\\yueye\\yueye_fjx_youlong\\Debug\\',0,12,1,2
+	.word	.L48
+	.byte	3
+	.byte	'anglesComputed',0,2,22,6
+	.word	.L213
+	.byte	1,5,3
+	.word	anglesComputed
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('anglesComputed')
+	.sect	'.debug_abbrev'
+.L122:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_loc',debug,cluster('MahonyAHRSinit')
+	.sect	'.debug_loc'
+.L34:
+	.word	-1,.L35,0,.L219-.L35
+	.half	2
+	.byte	138,0
+	.word	.L219-.L35,.L181-.L35
+	.half	2
+	.byte	138,8
+	.word	.L181-.L35,.L181-.L35
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L182:
+	.word	-1,.L35,0,.L220-.L35
+	.half	1
+	.byte	84
+	.word	.L222-.L35,.L223-.L35
+	.half	1
+	.byte	88
+	.word	0,0
+.L183:
+	.word	-1,.L35,0,.L221-.L35
+	.half	1
+	.byte	85
+	.word	.L224-.L35,.L225-.L35
+	.half	1
+	.byte	95
+	.word	.L225-.L35,.L234-.L35
+	.half	1
+	.byte	93
+	.word	0,0
+.L184:
+	.word	-1,.L35,0,.L221-.L35
+	.half	1
+	.byte	86
+	.word	.L226-.L35,.L227-.L35
+	.half	1
+	.byte	92
+	.word	.L235-.L35,.L236-.L35
+	.half	1
+	.byte	85
+	.word	0,0
+.L201:
+	.word	-1,.L35,.L245-.L35,.L248-.L35
+	.half	1
+	.byte	82
+	.word	.L249-.L35,.L181-.L35
+	.half	2
+	.byte	145,120
+	.word	.L252-.L35,.L251-.L35
+	.half	1
+	.byte	81
+	.word	0,0
+.L199:
+	.word	-1,.L35,.L242-.L35,.L245-.L35
+	.half	1
+	.byte	82
+	.word	.L234-.L35,.L246-.L35
+	.half	1
+	.byte	93
+	.word	0,0
+.L193:
+	.word	-1,.L35,.L256-.L35,.L257-.L35
+	.half	1
+	.byte	82
+	.word	.L229-.L35,.L181-.L35
+	.half	1
+	.byte	91
+	.word	0,0
+.L192:
+	.word	-1,.L35,.L255-.L35,.L256-.L35
+	.half	1
+	.byte	82
+	.word	.L231-.L35,.L181-.L35
+	.half	1
+	.byte	90
+	.word	0,0
+.L194:
+	.word	-1,.L35,.L257-.L35,.L258-.L35
+	.half	1
+	.byte	82
+	.word	.L243-.L35,.L181-.L35
+	.half	1
+	.byte	92
+	.word	0,0
+.L190:
+	.word	-1,.L35,.L236-.L35,.L237-.L35
+	.half	1
+	.byte	82
+	.word	.L238-.L35,.L181-.L35
+	.half	1
+	.byte	94
+	.word	.L247-.L35,.L245-.L35
+	.half	1
+	.byte	84
+	.word	.L250-.L35,.L248-.L35
+	.half	1
+	.byte	84
+	.word	0,0
+.L191:
+	.word	-1,.L35,.L237-.L35,.L239-.L35
+	.half	1
+	.byte	82
+	.word	.L223-.L35,.L240-.L35
+	.half	1
+	.byte	88
+	.word	.L239-.L35,.L241-.L35
+	.half	1
+	.byte	84
+	.word	.L244-.L35,.L242-.L35
+	.half	1
+	.byte	84
+	.word	0,0
+.L189:
+	.word	-1,.L35,.L251-.L35,.L6-.L35
+	.half	1
+	.byte	82
+	.word	.L233-.L35,.L6-.L35
+	.half	1
+	.byte	89
+	.word	.L9-.L35,.L181-.L35
+	.half	1
+	.byte	89
+	.word	0,0
+.L202:
+	.word	-1,.L35,.L253-.L35,.L251-.L35
+	.half	1
+	.byte	85
+	.word	0,0
+.L203:
+	.word	-1,.L35,.L254-.L35,.L6-.L35
+	.half	1
+	.byte	95
+	.word	0,0
+.L185:
+	.word	-1,.L35,0,.L221-.L35
+	.half	1
+	.byte	87
+	.word	.L228-.L35,.L229-.L35
+	.half	1
+	.byte	91
+	.word	0,0
+.L186:
+	.word	-1,.L35,0,.L181-.L35
+	.half	2
+	.byte	145,0
+	.word	0,.L181-.L35
+	.half	2
+	.byte	145,0
+	.word	.L230-.L35,.L231-.L35
+	.half	1
+	.byte	90
+	.word	0,0
+.L187:
+	.word	-1,.L35,0,.L181-.L35
+	.half	2
+	.byte	145,4
+	.word	0,.L181-.L35
+	.half	2
+	.byte	145,4
+	.word	.L232-.L35,.L233-.L35
+	.half	1
+	.byte	89
+	.word	.L6-.L35,.L9-.L35
+	.half	1
+	.byte	89
+	.word	0,0
+.L188:
+	.word	-1,.L35,.L221-.L35,.L3-.L35
+	.half	1
+	.byte	82
+	.word	.L262-.L35,.L181-.L35
+	.half	1
+	.byte	82
+	.word	0,0
+.L200:
+	.word	-1,.L35,.L248-.L35,.L251-.L35
+	.half	1
+	.byte	82
+	.word	.L6-.L35,.L9-.L35
+	.half	1
+	.byte	82
+	.word	0,0
+.L198:
+	.word	-1,.L35,.L241-.L35,.L242-.L35
+	.half	1
+	.byte	82
+	.word	.L227-.L35,.L243-.L35
+	.half	1
+	.byte	92
+	.word	0,0
+.L196:
+	.word	-1,.L35,.L259-.L35,.L260-.L35
+	.half	1
+	.byte	82
+	.word	.L246-.L35,.L181-.L35
+	.half	1
+	.byte	93
+	.word	0,0
+.L195:
+	.word	-1,.L35,.L258-.L35,.L259-.L35
+	.half	1
+	.byte	82
+	.word	.L240-.L35,.L181-.L35
+	.half	1
+	.byte	88
+	.word	0,0
+.L197:
+	.word	-1,.L35,.L260-.L35,.L261-.L35
+	.half	1
+	.byte	82
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('MahonyAHRSupdateIMU')
+	.sect	'.debug_loc'
+.L38:
+	.word	-1,.L39,0,.L163-.L39
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L167:
+	.word	-1,.L39,0,.L389-.L39
+	.half	1
+	.byte	87
+	.word	.L393-.L39,.L394-.L39
+	.half	1
+	.byte	91
+	.word	.L396-.L39,.L397-.L39
+	.half	1
+	.byte	91
+	.word	.L389-.L39,.L398-.L39
+	.half	1
+	.byte	91
+	.word	.L398-.L39,.L400-.L39
+	.half	1
+	.byte	83
+	.word	0,0
+.L168:
+	.word	-1,.L39,0,.L163-.L39
+	.half	2
+	.byte	145,0
+	.word	0,.L163-.L39
+	.half	2
+	.byte	145,0
+	.word	.L391-.L39,.L392-.L39
+	.half	1
+	.byte	92
+	.word	.L392-.L39,.L401-.L39
+	.half	1
+	.byte	84
+	.word	0,0
+.L169:
+	.word	-1,.L39,0,.L163-.L39
+	.half	2
+	.byte	145,4
+	.word	0,.L163-.L39
+	.half	2
+	.byte	145,4
+	.word	.L393-.L39,.L395-.L39
+	.half	1
+	.byte	93
+	.word	.L395-.L39,.L21-.L39
+	.half	1
+	.byte	85
+	.word	0,0
+.L164:
+	.word	-1,.L39,0,.L390-.L39
+	.half	1
+	.byte	84
+	.word	.L408-.L39,.L23-.L39
+	.half	1
+	.byte	88
+	.word	.L411-.L39,.L21-.L39
+	.half	1
+	.byte	88
+	.word	.L414-.L39,.L415-.L39
+	.half	1
+	.byte	88
+	.word	.L415-.L39,.L416-.L39
+	.half	1
+	.byte	82
+	.word	0,0
+.L165:
+	.word	-1,.L39,0,.L389-.L39
+	.half	1
+	.byte	85
+	.word	.L409-.L39,.L23-.L39
+	.half	1
+	.byte	89
+	.word	.L412-.L39,.L21-.L39
+	.half	1
+	.byte	89
+	.word	.L417-.L39,.L418-.L39
+	.half	1
+	.byte	89
+	.word	.L418-.L39,.L419-.L39
+	.half	1
+	.byte	83
+	.word	0,0
+.L166:
+	.word	-1,.L39,0,.L389-.L39
+	.half	1
+	.byte	86
+	.word	.L410-.L39,.L23-.L39
+	.half	1
+	.byte	90
+	.word	.L413-.L39,.L21-.L39
+	.half	1
+	.byte	90
+	.word	.L420-.L39,.L421-.L39
+	.half	1
+	.byte	90
+	.word	.L421-.L39,.L422-.L39
+	.half	1
+	.byte	84
+	.word	0,0
+.L174:
+	.word	-1,.L39,.L406-.L39,.L21-.L39
+	.half	1
+	.byte	81
+	.word	0,0
+.L175:
+	.word	-1,.L39,.L407-.L39,.L21-.L39
+	.half	1
+	.byte	82
+	.word	0,0
+.L176:
+	.word	-1,.L39,.L401-.L39,.L21-.L39
+	.half	1
+	.byte	84
+	.word	0,0
+.L171:
+	.word	-1,.L39,.L402-.L39,.L21-.L39
+	.half	1
+	.byte	86
+	.word	0,0
+.L172:
+	.word	-1,.L39,.L403-.L39,.L21-.L39
+	.half	1
+	.byte	87
+	.word	0,0
+.L173:
+	.word	-1,.L39,.L404-.L39,.L405-.L39
+	.half	1
+	.byte	95
+	.word	0,0
+.L177:
+	.word	-1,.L39,.L423-.L39,.L424-.L39
+	.half	1
+	.byte	85
+	.word	0,0
+.L178:
+	.word	-1,.L39,.L425-.L39,.L426-.L39
+	.half	1
+	.byte	86
+	.word	0,0
+.L179:
+	.word	-1,.L39,.L427-.L39,.L428-.L39
+	.half	1
+	.byte	87
+	.word	0,0
+.L170:
+	.word	-1,.L39,.L389-.L39,.L399-.L39
+	.half	1
+	.byte	82
+	.word	.L428-.L39,.L163-.L39
+	.half	1
+	.byte	82
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('Mahony_Init')
+	.sect	'.debug_loc'
+.L30:
+	.word	-1,.L31,0,.L161-.L31
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L162:
+	.word	-1,.L31,0,.L161-.L31
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('Mahony_computeAngles')
+	.sect	'.debug_loc'
+.L40:
+	.word	-1,.L41,0,.L180-.L41
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('Mahony_invSqrt')
+	.sect	'.debug_loc'
+.L32:
+	.word	-1,.L33,0,.L207-.L33
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L209:
+	.word	-1,.L33,.L215-.L33,.L216-.L33
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L212:
+	.word	-1,.L33,.L214-.L33,.L217-.L33
+	.half	1
+	.byte	95
+	.word	0,0
+.L208:
+	.word	-1,.L33,0,.L214-.L33
+	.half	1
+	.byte	84
+	.word	0,0
+.L210:
+	.word	-1,.L33,0,.L214-.L33
+	.half	1
+	.byte	84
+	.word	.L217-.L33,.L218-.L33
+	.half	1
+	.byte	95
+	.word	.L218-.L33,.L207-.L33
+	.half	1
+	.byte	82
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('Mahony_update')
+	.sect	'.debug_loc'
+.L36:
+	.word	-1,.L37,0,.L263-.L37
+	.half	2
+	.byte	138,0
+	.word	.L263-.L37,.L123-.L37
+	.half	2
+	.byte	138,40
+	.word	.L123-.L37,.L123-.L37
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L128:
+	.word	-1,.L37,0,.L264-.L37
+	.half	1
+	.byte	87
+	.word	.L268-.L37,.L269-.L37
+	.half	1
+	.byte	88
+	.word	.L10-.L37,.L289-.L37
+	.half	1
+	.byte	87
+	.word	.L269-.L37,.L271-.L37
+	.half	1
+	.byte	95
+	.word	.L291-.L37,.L16-.L37
+	.half	2
+	.byte	145,116
+	.word	.L357-.L37,.L358-.L37
+	.half	1
+	.byte	95
+	.word	.L361-.L37,.L362-.L37
+	.half	1
+	.byte	95
+	.word	0,0
+.L129:
+	.word	-1,.L37,0,.L123-.L37
+	.half	2
+	.byte	145,0
+	.word	.L270-.L37,.L271-.L37
+	.half	1
+	.byte	89
+	.word	.L271-.L37,.L273-.L37
+	.half	1
+	.byte	95
+	.word	.L351-.L37,.L352-.L37
+	.half	1
+	.byte	95
+	.word	.L363-.L37,.L364-.L37
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L130:
+	.word	-1,.L37,0,.L123-.L37
+	.half	2
+	.byte	145,4
+	.word	.L272-.L37,.L273-.L37
+	.half	1
+	.byte	90
+	.word	.L273-.L37,.L292-.L37
+	.half	1
+	.byte	95
+	.word	.L352-.L37,.L353-.L37
+	.half	1
+	.byte	95
+	.word	.L356-.L37,.L357-.L37
+	.half	1
+	.byte	95
+	.word	0,0
+.L147:
+	.word	-1,.L37,.L317-.L37,.L327-.L37
+	.half	1
+	.byte	82
+	.word	.L328-.L37,.L329-.L37
+	.half	1
+	.byte	83
+	.word	0,0
+.L148:
+	.word	-1,.L37,.L336-.L37,.L337-.L37
+	.half	1
+	.byte	81
+	.word	0,0
+.L125:
+	.word	-1,.L37,0,.L265-.L37
+	.half	1
+	.byte	84
+	.word	.L265-.L37,.L280-.L37
+	.half	1
+	.byte	95
+	.word	.L281-.L37,.L123-.L37
+	.half	2
+	.byte	145,100
+	.word	.L286-.L37,.L264-.L37
+	.half	1
+	.byte	84
+	.word	.L368-.L37,.L369-.L37
+	.half	1
+	.byte	95
+	.word	.L371-.L37,.L372-.L37
+	.half	1
+	.byte	95
+	.word	.L374-.L37,.L375-.L37
+	.half	1
+	.byte	95
+	.word	.L375-.L37,.L376-.L37
+	.half	1
+	.byte	82
+	.word	0,0
+.L126:
+	.word	-1,.L37,0,.L266-.L37
+	.half	1
+	.byte	85
+	.word	.L266-.L37,.L282-.L37
+	.half	1
+	.byte	95
+	.word	.L283-.L37,.L123-.L37
+	.half	2
+	.byte	145,108
+	.word	.L287-.L37,.L264-.L37
+	.half	1
+	.byte	85
+	.word	.L369-.L37,.L370-.L37
+	.half	1
+	.byte	95
+	.word	.L372-.L37,.L373-.L37
+	.half	1
+	.byte	95
+	.word	.L377-.L37,.L378-.L37
+	.half	1
+	.byte	95
+	.word	.L378-.L37,.L379-.L37
+	.half	1
+	.byte	83
+	.word	0,0
+.L127:
+	.word	-1,.L37,0,.L267-.L37
+	.half	1
+	.byte	86
+	.word	.L267-.L37,.L284-.L37
+	.half	1
+	.byte	95
+	.word	.L285-.L37,.L123-.L37
+	.half	2
+	.byte	145,112
+	.word	.L288-.L37,.L264-.L37
+	.half	1
+	.byte	86
+	.word	.L370-.L37,.L18-.L37
+	.half	1
+	.byte	95
+	.word	.L373-.L37,.L16-.L37
+	.half	1
+	.byte	95
+	.word	.L380-.L37,.L381-.L37
+	.half	1
+	.byte	95
+	.word	.L381-.L37,.L382-.L37
+	.half	1
+	.byte	84
+	.word	0,0
+.L155:
+	.word	-1,.L37,.L349-.L37,.L16-.L37
+	.half	1
+	.byte	87
+	.word	0,0
+.L156:
+	.word	-1,.L37,.L350-.L37,.L16-.L37
+	.half	1
+	.byte	83
+	.word	0,0
+.L157:
+	.word	-1,.L37,.L339-.L37,.L16-.L37
+	.half	1
+	.byte	82
+	.word	0,0
+.L149:
+	.word	-1,.L37,.L338-.L37,.L339-.L37
+	.half	1
+	.byte	82
+	.word	0,0
+.L150:
+	.word	-1,.L37,.L340-.L37,.L16-.L37
+	.half	1
+	.byte	84
+	.word	0,0
+.L151:
+	.word	-1,.L37,.L344-.L37,.L16-.L37
+	.half	1
+	.byte	85
+	.word	0,0
+.L152:
+	.word	-1,.L37,.L347-.L37,.L16-.L37
+	.half	1
+	.byte	86
+	.word	0,0
+.L153:
+	.word	-1,.L37,.L298-.L37,.L16-.L37
+	.half	1
+	.byte	88
+	.word	0,0
+.L154:
+	.word	-1,.L37,.L329-.L37,.L350-.L37
+	.half	1
+	.byte	83
+	.word	0,0
+.L145:
+	.word	-1,.L37,.L316-.L37,.L317-.L37
+	.half	1
+	.byte	81
+	.word	0,0
+.L146:
+	.word	-1,.L37,.L325-.L37,.L326-.L37
+	.half	1
+	.byte	95
+	.word	0,0
+.L131:
+	.word	-1,.L37,0,.L123-.L37
+	.half	2
+	.byte	145,8
+	.word	.L274-.L37,.L275-.L37
+	.half	1
+	.byte	91
+	.word	.L275-.L37,.L277-.L37
+	.half	1
+	.byte	95
+	.word	.L313-.L37,.L314-.L37
+	.half	1
+	.byte	95
+	.word	.L322-.L37,.L323-.L37
+	.half	1
+	.byte	95
+	.word	.L333-.L37,.L334-.L37
+	.half	1
+	.byte	95
+	.word	.L359-.L37,.L360-.L37
+	.half	1
+	.byte	95
+	.word	.L365-.L37,.L366-.L37
+	.half	1
+	.byte	95
+	.word	0,0
+.L132:
+	.word	-1,.L37,0,.L123-.L37
+	.half	2
+	.byte	145,12
+	.word	.L276-.L37,.L277-.L37
+	.half	1
+	.byte	92
+	.word	.L277-.L37,.L279-.L37
+	.half	1
+	.byte	95
+	.word	.L312-.L37,.L313-.L37
+	.half	1
+	.byte	95
+	.word	.L321-.L37,.L322-.L37
+	.half	1
+	.byte	95
+	.word	.L332-.L37,.L333-.L37
+	.half	1
+	.byte	95
+	.word	.L353-.L37,.L354-.L37
+	.half	1
+	.byte	95
+	.word	.L366-.L37,.L367-.L37
+	.half	1
+	.byte	95
+	.word	0,0
+.L133:
+	.word	-1,.L37,0,.L123-.L37
+	.half	2
+	.byte	145,16
+	.word	.L278-.L37,.L279-.L37
+	.half	1
+	.byte	93
+	.word	.L279-.L37,.L293-.L37
+	.half	1
+	.byte	95
+	.word	.L314-.L37,.L315-.L37
+	.half	1
+	.byte	95
+	.word	.L323-.L37,.L324-.L37
+	.half	1
+	.byte	95
+	.word	.L334-.L37,.L335-.L37
+	.half	1
+	.byte	95
+	.word	.L354-.L37,.L355-.L37
+	.half	1
+	.byte	95
+	.word	.L358-.L37,.L359-.L37
+	.half	1
+	.byte	95
+	.word	0,0
+.L135:
+	.word	-1,.L37,.L294-.L37,.L295-.L37
+	.half	1
+	.byte	95
+	.word	.L296-.L37,.L16-.L37
+	.half	2
+	.byte	145,104
+	.word	.L341-.L37,.L342-.L37
+	.half	1
+	.byte	95
+	.word	0,0
+.L136:
+	.word	-1,.L37,.L297-.L37,.L298-.L37
+	.half	1
+	.byte	88
+	.word	0,0
+.L137:
+	.word	-1,.L37,.L299-.L37,.L16-.L37
+	.half	1
+	.byte	89
+	.word	0,0
+.L138:
+	.word	-1,.L37,.L300-.L37,.L16-.L37
+	.half	1
+	.byte	90
+	.word	0,0
+.L139:
+	.word	-1,.L37,.L301-.L37,.L302-.L37
+	.half	1
+	.byte	95
+	.word	.L303-.L37,.L16-.L37
+	.half	2
+	.byte	145,96
+	.word	.L318-.L37,.L319-.L37
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L330-.L37,.L331-.L37
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L348-.L37,.L349-.L37
+	.half	1
+	.byte	87
+	.word	0,0
+.L140:
+	.word	-1,.L37,.L304-.L37,.L16-.L37
+	.half	1
+	.byte	91
+	.word	0,0
+.L141:
+	.word	-1,.L37,.L305-.L37,.L16-.L37
+	.half	1
+	.byte	92
+	.word	0,0
+.L142:
+	.word	-1,.L37,.L306-.L37,.L16-.L37
+	.half	1
+	.byte	93
+	.word	0,0
+.L143:
+	.word	-1,.L37,.L307-.L37,.L16-.L37
+	.half	1
+	.byte	94
+	.word	0,0
+.L144:
+	.word	-1,.L37,.L308-.L37,.L309-.L37
+	.half	1
+	.byte	95
+	.word	.L310-.L37,.L16-.L37
+	.half	2
+	.byte	145,120
+	.word	.L311-.L37,.L312-.L37
+	.half	1
+	.byte	95
+	.word	.L320-.L37,.L321-.L37
+	.half	1
+	.byte	95
+	.word	.L342-.L37,.L343-.L37
+	.half	1
+	.byte	95
+	.word	.L345-.L37,.L346-.L37
+	.half	1
+	.byte	95
+	.word	0,0
+.L158:
+	.word	-1,.L37,.L383-.L37,.L384-.L37
+	.half	1
+	.byte	85
+	.word	0,0
+.L159:
+	.word	-1,.L37,.L385-.L37,.L386-.L37
+	.half	1
+	.byte	86
+	.word	0,0
+.L160:
+	.word	-1,.L37,.L387-.L37,.L388-.L37
+	.half	1
+	.byte	87
+	.word	0,0
+.L134:
+	.word	-1,.L37,.L289-.L37,.L290-.L37
+	.half	1
+	.byte	82
+	.word	.L388-.L37,.L13-.L37
+	.half	1
+	.byte	82
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('getPitch')
+	.sect	'.debug_loc'
+.L44:
+	.word	-1,.L45,0,.L205-.L45
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('getRoll')
+	.sect	'.debug_loc'
+.L42:
+	.word	-1,.L43,0,.L204-.L43
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('getYaw')
+	.sect	'.debug_loc'
+.L46:
+	.word	-1,.L47,0,.L206-.L47
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L901:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,26,8,27,8,30,8,29,8,28,8,16,8,17,8,24,8,25,8,31,8,32,8,33,8,34,8,35,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('Mahony_Init')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L901,.L31,.L161-.L31
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('Mahony_invSqrt')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L901,.L33,.L207-.L33
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('MahonyAHRSinit')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L901,.L35,.L181-.L35
+	.byte	4
+	.word	(.L219-.L35)/2
+	.byte	19,8,22,26,3,19,138,8,4
+	.word	(.L181-.L219)/2
+	.byte	19,0,8,26,0,0
+	.sdecl	'.debug_frame',debug,cluster('Mahony_update')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L901,.L37,.L123-.L37
+	.byte	4
+	.word	(.L263-.L37)/2
+	.byte	19,40,22,26,3,19,138,40,4
+	.word	(.L123-.L263)/2
+	.byte	19,0,8,26,0,0
+	.sdecl	'.debug_frame',debug,cluster('MahonyAHRSupdateIMU')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L901,.L39,.L163-.L39
+	.sdecl	'.debug_frame',debug,cluster('Mahony_computeAngles')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L901,.L41,.L180-.L41
+	.sdecl	'.debug_frame',debug,cluster('getRoll')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L901,.L43,.L204-.L43
+	.sdecl	'.debug_frame',debug,cluster('getPitch')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L901,.L45,.L205-.L45
+	.sdecl	'.debug_frame',debug,cluster('getYaw')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L901,.L47,.L206-.L47
+	; Module end
